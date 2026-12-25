@@ -1,579 +1,189 @@
-<!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>抗菌薬スキマ演習</title>
-<meta name="description" content="抗菌化学療法認定薬剤師の試験対策。5問3分で解ける演習とスペクトル早見表。">
-<meta name="theme-color" content="#4b3a8f">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="icon" href="icon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="スキマ演習">
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>抗菌薬認定試験ドリル</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="抗菌薬の5択問題を解く学習アプリ。オフラインで使えます。"><meta name="robots" content="noindex">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAYFBMVEX/+fn/9Pb+7/P77PH86e/76fD76e/76e766e/66O755+755u345u3m0OC8l72PYZ1zOYSGJnBJJH5IJH54I3FHIn3JIVxHIXxGIX1GIXxGIXtFIXyZGmJBG3k8FnY4EnMe/Oi2AAAU5UlEQVR4Xu1d226sOhL1Jc3E+IZsOXsA2f7/vxyVzcWAoelOFGmk1MN5yNkhq4u6riq7Uf9/KOj/EPMf6F+TP/P4LfnT9G/Jn6Z/S/40/Vvyp+nfkj9N/5b8aXoS55w11lprrLPO/bz+f1TTzhpj3eC9D5N478f805+E/mOgnTHO+xiDN6brOp2k6zpjfICf9sb8GPAfAe2scT5EbzqtlJSSNQQnIc1DSqmU7swYo+9/SOM/ANqaIUTfaSUFxQhjQpqG8ZbzlrOmIQRjhIiQSnc9vIcfsJTvgnamD9EAYIwwbbgQLWNNIYy1QghGCcIPqbQJYTT2mwb+PdDW+jhqJTHCDy7aDdqtAPSGIAy4o7fmW7C/A9q4EDolCSJMtDuQVWlFSzCWqguh/45bvg/a9MF3SgDiCw3vhQlOEFV6jMP72n4XtHXBa0nw4xXEWZhoMJbaxP5d2O+BdgYgY8zEHas4CucESe2ifc8l3wJtfOgkxvyWIZ+ZN8D2/i3TfgO0ddEo8i3I2UoIVt1bpv06aOO9Fojx9wyjlJbjT2XD68p+FbSzsZOInttyC9mF33RP3iDZxf5Vy34RtPFBC3wOiXGCMCEYkZuwBSFq8C+GkddAm2AUoueWwQmkvA7qEETvuWnLQNmvoX4JtAHTuFChwFKPEUrpaLTAN81eYKHjS73CC6Cdi/qTXERmgaQJvTHWGjNGI++i5hSrMLxg2PdB2zEo9LjQHsdy8N56n4p9E4wk9yykYS1S4wuGfRu09V6hyzqOyhQNpZlRd4LerUrgJd1HfRe09YNCl0mbIx17gxBSk1uZ+OQ3ShFYmnDXHW+Ctt5IfImZEWn6wdAVtPMvqBpQd3dR3wP9HHPDkQrGBi2VGaYK33qJb1p10zSCiLuob4G2fnii56YRSEfTu+DDMHfdT+2DtW3hJYKImxZyB7Qbvbq2DQCNAXQP9MzcSpmoCzdg296xaVpOCTTsS+AHu/Z3It8t0OGGR02gSyk0zaC1pWVXxjjGQkop6ZpiBZZuvMGO3AD99C0nEUvUWMSE+QVxAiSCIIgAq5AK0wc0L4P3plNr7hRI+X/PUT8HDS/5hjtxrML+1Y45vbAGQRNuTKclziUJo1T74Hsg0aJRi79WPnpFnoI2ofv8vJEj2EN0OassJh06Ar/IKFEmAq0X4qgF4fCjTx2HkAzYGh9X1G12jWt5Btp5I+HPPJeDksA6EkCq4+CtBS7VxQ60z4iOg9FdfjfWxfQv8ysQ3VNnfAba3nHC/OdaulGSiTq99QywG4rknj6fkQhN+Oy41ikcy/6ZMz4BvY1a58JESykRXZwoL2ds1ATMCgBaI5G0Y3rnJmrSiM6HDuEi4+slpt4w62vQ1nficcOgOUUQvwjWMQxAR48haALlEpRRLmqEkI7ZT01QkDwHIxGdLcF5sxZXLdZP8vk1aOdvFcUMizk6SG1DjN5oiRv4tElvoUMIz25qgobk6fxi032f/tAcoloizbWBXIK+ZxzsEysTgh+9j0FLoZRSwIokYwK1WRu0mpwO8JlPHWzvxrh63CYXPDWQK9Cbl3YqnxClvO9N78CSjUQYYdJmvaVg4HoXYljDoZcAuncFd7BNYIwsH7EqV6DB+p7zXhzr2A/dXPr7XpKV9GVUpP9hC07aeTnb9yJ2SZ759chtyN/JBWg7JYdrEVhFMyjoPKY2q6yiZ9ClOC/nPmGVKXlOkkvGU7kAfeqFbFOwfXY+QHSoNyzHN+28aeUu4zvftR+FcqCjuPDFc9Am6Fo7zQQjhCykdItVMN4IhJKdQn7bADjqzEAw3JX7h5rs2hfPQTtf66Y5RQQKSjIVlAmUDZ3Sq6cNxS8yIndVG2R3IkNJdJiwTwc1s1rlFLStKrrFQnXGuVRQpiQNIa13vogOuSJlAqRN/W5pniZ0FErC6Jaa0EB9syskL1V9DrrW4LUQkb3vex+mgnKyWVdEh/SuW4IQxgg3gm5avwlgixRMSaciqsLrXFr1Gehq6Gixit4DP+HmgrISUtP7B05PayUphoY12hSTnQUKJ3lKi1UX4GEhwkzhGFkhkp4FkHPQx7YQXuo/r7tsvdZCQVkJTv8dJZK6jxHGy53CLRFQ8I+u9wEmCDlVAjetO9NBY1CrfVsic4VVkRPQwFl87ColCPnWqyVOuN5LLCB6bJ5rvcGqD86AWA/FHsVSd84PRitKOOOp5+IfGD+EIAjXeatUALwEutYXwlMGoJDkUq9pzHOeLsREpeLofcgBEErRdmpiBRh6Yq8zbNHQTbO7kaM6Fjl1RJlapW3AHyEOrhG57yFl7xpa6zs1jl5LPX0WaAZ4yx8E4Eqlv74UsNfZSPa0QilTBXDbPCDe7cvo9MmhoNR+fk4Kbgw8ZuU6hiB18KmAzm/X5YDPmMBSfU1SdOCncp7L65quWcdEIQ1lRAY2hn1SYB6Bo4GYEpQMUDJD1Z+NHVQtgDeTM2SQ54X6edlUBe0Gc7CO+YNvIzJQSNBtu+jHFL07mSt8JdRs6qnChd6vxFyi3tYyq3yc9bhV0FB2HJqsytuamgTWQHQwY2+0+sQNhMQhmDDzkA7yOqfi6+tLiQI5z+w1Z5QQ8phZnEJO7aMOusYsV7x5oZBgSC+lFBh/sBxNbDGOSMUyAnvGqLARhYBgaDI7xhE+wIa/WA16dfOopXAofXbhfrSzFTHREEJoK46cTZ9AP0DRXy1K2CcR9D+c0OkHSuL93CDNFmokWQ00ZJZKD34gf2ZmIwvLKzWVArp3kkwWLUvDlnhj6Irvo+xZfqmBBpOutFmQWBfuGRQ4DJKIfaQ9GiJU+KzU8BL38M45Jytf5KzUq4I+GZZsC8pEZonkQyVtlpL9JiEkd62CzgauV4N5bIN2jdQEqZvHydgBRhSw7pVWHH1QCBOR3I8V1XBKNgXqFD95XdMQUEozT765CtSncwwqpQL6vymuVgUKyhj8OEJEVkiqLhG4ihR1GnAtxXTNGSgG66DBByVCaFX1Lj0wWuUSKqCd707nfxy4pC4BbVGiaIaxLDhz0SnHZfkEODHcNmyfWlJShP+oMgruVS3qDFkF9IkfZuGPFFcFxljH0Q8WKBoTXJmVYXYCa2zG2CEGRQRMVeg2H4KkKPiliyD49bVNaieeWAN9ObQEfpQQKoiOvV0pmrF0AxjRmxBjDL3OhFPNPjbhbxa28cWT9FLV9L5pYRxkSewMKjYVjZNITsW02Q46OUWJ0lNCyEztEYE3GgVL2BUjSfgGNISi/x5r06pNb4MHYwQhqN4L2DCruKBoGpbWTtGscCBR252BNDUz//rPBvRJe3sE7YCWL8qltHgyqWsOSBBADxTNZ8kRwZ4mVrB7B6Y9Qu/+OWfs5H+UphJqJ3t+CJRzLD+egmZYztFfLd5WUDTrI3fcBXww72MqHpwZg8LtqluJH4xBmN7JLlA3zcK7X8dp67tCz9v8Oz8zFxgVimYVjqXv/cJL2x48BWPYppawhsjgUx1A75cteLW7PWra+m59z2z34GkKVaNo9u5Ls9XTyVXTJIQzihHCdCpYyFNF3wZdMLxZGapw82whJxRNUWWl6jsqhNCc0yAzioYBgTBPbckufqh9mZcomzs2XZB4jPKcswrrSwZQ6ym2DHOa9ngj0dJ1wXN3hN2uBVPkUBDXs0vFPFbmMVcMoK71PSYDgXpvT9F07UcK5zkwpvmt864DZilJbRjCiVhrvArmd0CzbHSSlB4DibYyU44Kf8KJAIQpZ3OAdWPReax9TlHH0ZlXUAJVSJA3NF2LpF8cKsD9w1LQztlPCUTZkhWKbml0ZfyHkwKi/WQMIyoEx/UdxddBHxwl6z2VgKn3Wima0RevQ3FovvftHUzZl+qRNzhlWSoY4w2llFW68fpCRrUJWG36FDSEAA5j+pmiCV6Cyy4CxOSePiyiEmOYAhWspECP9oocu6/pvPEA6aiSaL84bCwCYw5Z2g/jkOrpDWZ4HQdXXYtHRrHq4JwRMMFpleJU6tTHZXKZHHErhGbjlRwBRWOhIaDJY8taM9lHGWHX4JGWPfzMBC+EdVVuJ5c1I9aaJGiypk+hOPrIFE0KjWLT7WGiYnF4KHVdKfkkzH2Yi5Lr7c67oNNaSraPnFy2sikoJf4ghPI2/TOyaZz4JwyD5mDuhmn7I42WYm+UurfdWW0SK1VewT4ea5pduyExZ2xqAHVJ1CUmRgUYCCQjMQqRtJKfB48SoZnyutwa+GjvlaabNYZDwQTVQuqiJ4GXUm+1EW+x7OCwHzyyU0oSGFRA2WIGgdA8/t7X73sOoTK5rXQum+H6FrWamIoiqlyAbjgmENlGQB2j7xR+cCLdYIMWQs9+etGTtkTe5D12awyrEWtZqUXkGakBvEvLCJLdYGw6Yxmipp+JCXUBOviprp9I95qALVV402o3vqHyOBwRm9qtXItsOC59BbrhRJrgwzo0+swjGjuMC5hK+TfLfQphP/ecGltE+Ect2UALUumrZSqs8iK4nOtTcLpcHxaj8SvQt8maPG7Y+EMuOc9rEXbs9hIXAIPxoUtDoxz8bJBqX9VfmMfJik2VVB+OE5cUtvedxlxAVcJHpvmJdBa2rtZlkKAPg9gLRzyZyr1C9dZBw1s55vv0qpJJOq/osnLiRiN2nGJ1KpXlbL5VB13uPZcl+6ETndi3Q+rM9HjesBuCmU5kzPaxaXoukssrpLr13Un5UmGZM6vAyCbhT4OIySStX3sBsIXtdmcoyuydnK0VnoyZ60dUavYxjRxgmDh7o6JTsT/7UdG+JAPulv7BpV2Kk03n0/Wa+yM5kKOq13VchmgmGwlEx1RxVTQF6ZYKnZlgYwZYUDlbo2uxLLb5CjkdftZL8yN5s7JRnGNY7tZw3CyvcBxtMnmdoAQ2VECMFkR8nvQArw0/i+p0J6zZUE6q5MDhuNkQ4bxZ/JeXZRiRO542z4IZAyY4t1sEGtsT1FUi72RQlDZvT17aBrUESm4WDmeCRjhuZk0/rSXtt64guaQHiwfGiMApwE7XyYMGqiX/r7Y5ceKIF5m1YXA9AEwdJC1tCDAXx83gBBLPabwIcOu4lLWwcx8DtIpGpa3lvZwvjJ1Ej9oawqLSBkgZ2AQr7D55utdy2d7MG9Hpo8xUA2zZfGbmiz2Ijv4f3FpijI96jjelPNrdzs4iJ6CfzF2gXdkSFeA0Np/cmna7c4ZKQ6Nx2Wf6XIIhbNVOmwrOQM26d8eTsvTcpqHSe34sjwnRfDTpEDDYwTjC9uYMeuZmlqFRagKmh/K8c0+L6u8Qri523M52mCCePjl0ISgwzRQOAWe12NDBcbMplcATIGtwoOvSjt5j9lsgzWzJAzvYhtqa9dm09kLT9T2VTR0CYSt7v0QsO43zISyM42xhraDAgCFEFh/IO/ewMrTs3B/Knau9zTNN9zu+uRaw5xM3RpHP6biZPRw3mxsfKXAzp+uU3p1XeWM988DdroQ/3xW7uG3z+jxA9n5Yt8ref7YrBPRCmoPCtRrtxIDNgEJYs/RupPbmguxFmTuduCm9v6scN0uDX6x9LjOcXxiwmQe2xaUT496o9zuKT2uPJFeqhknA1vvVobaBnSI473dkwGojzR3j/u7Sdw9bPPWiEf6q20yB+lHuGhLrO5o/W4UBY/u0sTuPe73zfeGIed+yWsrUvF/JfUMCC+keTnAsZNL88o4HLqGQKhR0regr0LtzHJu2K3m/VqX3bxdqUosN3VaQCAk38USTux2THVRoK2jYcym3pfZyHvLSkYRDck1eOIWj0vuhWIFEnjJLOm5GH/DPTNB0HQrMsZuR7fGstHO/ChC8V4cSr0CfVSA17+9HiT91CON83IxSkY7YbBmwaQ9ttzJk/MZ9TpcIZ7kE3Q+25ovVhQYYXc0xGTYlHnknBN7XOhFYyKtUfE/nCKwJY7mYMx2dupBr0HDitBZAHnvWOA8n2on2kxhI3Qn0lgGb5zkcyy76wVo7rAE8y5PjRFcZcQ7WteNbx8dOXUPbEpgh5eNmlbdcBAlOPlVnQgib48z1X3vFEcGlYO//EPcqC4Oz98MdYtOOf6rTtquiZZnefuT2HQ6OF28zmfuTU9jX5pEiSOXCi/3C4M77J9nHiDRkWCtQWKpNd+qVd7OwdhdYavIMdG7r9l0FKLHo/Xbev7a6u5MZuxQC1+qJ3aT2SVrJ8hR0Pe5N3p8PvJjwr74sv3shJ5+tFLHMj96PHiD/XI1PSN4fxpr3rwLBa52gG++fdUPQUT47f31L070bxgp1BevanfHJ+9uzzowRYMDy1Tt9NM8OksKw4+lJ93ugT64kaRuYXSXuDobydWkzAxZCjH31iFYp/O61JM9tGkprGOJWzoSxo/cf2rLUSqa+tnpEq5CW0pu3SN0CnU451m5gYi2/ujAoJ7h0Bed89OlcWkqfHXK/V3ssYuB42/OTzVWBuNamzd4r4WR7lcL3oseUz4H8fhP1HXnhmp07cbpAfeMU+ZsCFxo9v9fjRfNI3ugUqm8afVvSrWRP7yJ5A3S6qAtf3Dv3tsCBkhcu6XrBPFLJF+GGv7fBnQjc8xfWUfkNuRfyJnHpwrynQe4lgWOKulwcuiEvgQbD7hW+ujPvVREUDnHcN+ckL4Lu7RC1ROVhnO8I41jocP/OuUleBZ3GlYpc3F15X6abTV+/kPpl0H1vRrDsu9dpnougCI7jvmga75hHiiLppl5En2XmK2HiAwllwutqfsOms6Sbb0HbN+7vqgkTcBDGvHXn7dugk40YqDbTvekvSssJEqqL790u/A3QvTM+ApOE6WvqbsUHUDrmfcivh7xCnBnhQnWB8GPfU58Ia+Fe9TZdq/76tcJv1R5HgavrgbgTQCpd3gOfThjBCjOFG9Xj8B3I39J0dknr83cEwFm4yo37CS6HO/cx3OSlOw+rHk8YpGfyRpzeiYMZUDDwXQwkfbfBowGUWVrePOCaCTjXCl8SEH15ZdS78n3QmUT3IYbpWyQEhZYwCcaYttP3SPgYfHmH1DfkR0Dnm13sEAJ8T0T6to606AlteNeZMc0R3U98gUSWnwI9ATfWwX0kedcHlv7hFG7/09+N8pOgszgHuzWTwPfQfNPrKvLzoH9B/kD/lvxp+rfkT9O/JX+a/i350/RvyZ+mf0v+NP1b8qfp35L/AQVDQ/GGg6/ZAAAAAElFTkSuQmCC">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="抗菌薬ドリル"><meta name="theme-color" content="#46217c">
 <style>
-*,*::before,*::after{box-sizing:border-box}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body{margin:0;font-size:14px}
-img{max-width:100%}
-[hidden]{display:none!important}
-</style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+:root{color-scheme:light dark;--bg:light-dark(#fff,#140e1c);--ink:light-dark(#1d1428,#f1ebf7);--sub:light-dark(#5f546d,#b9adc8);--cv:light-dark(#46217c,#b795ee);--band:light-dark(#46217c,#2b1650);--saf:light-dark(#c9215c,#ff7fa8);--wash:light-dark(#fbe9ef,#331626);--line:light-dark(#d9d0e4,#41344f);--ok:light-dark(#efe8f9,#2c1c47)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;line-break:strict}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,5vw,46px);line-height:1.15;font-weight:900}h2{font-size:26px;line-height:1.3;font-weight:900}h3{font-size:18px;line-height:1.45}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;border:1.5px solid var(--cv);background:none;color:var(--cv);border-radius:8px;padding:6px 16px;font-weight:700;cursor:pointer}
+button.p{background:var(--cv);color:var(--bg)}button:disabled{opacity:.4;cursor:default}
+select,input,textarea{min-height:44px;font-size:16px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:6px 10px}
+:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.sub{color:var(--sub);font-size:14px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
 <style>
-/* Layout: 片手で操作する一列のカード。上に進捗、下に固定の回答ボタン。グラム染色の紫と赤を意味色に */
-:root{
-  --bg:#f3f5f4; --surface:#ffffff; --ink:#1d2421; --muted:#5f6b66; --line:#d9dfdc;
-  --accent:#4b3a8f; --accent-soft:#e9e5f6; --ok:#1f7a55; --ok-soft:#e1f2ea; --ng:#b8323f; --ng-soft:#f8e3e5; --warn:#8a6100; --warn-soft:#fbf0d4;
-  --f-body:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#141917; --surface:#1d2421; --ink:#e7ecea; --muted:#9aa7a1; --line:#2f3935;
-  --accent:#a998f0; --accent-soft:#2c2645; --ok:#5fcf9c; --ok-soft:#183328; --ng:#f07a86; --ng-soft:#3a1d21; --warn:#e8bf5a; --warn-soft:#3a3018; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#141917; --surface:#1d2421; --ink:#e7ecea; --muted:#9aa7a1; --line:#2f3935;
-  --accent:#a998f0; --accent-soft:#2c2645; --ok:#5fcf9c; --ok-soft:#183328; --ng:#f07a86; --ng-soft:#3a1d21; --warn:#e8bf5a; --warn-soft:#3a3018; color-scheme:dark}
-html,body{background:var(--bg)}
-body{color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.7;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:640px;margin:0 auto;padding-block:20px 120px}
-button{font:inherit;color:inherit;cursor:pointer}
-button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-h1{font-size:1.35rem;margin:0;text-wrap:balance;letter-spacing:.02em}
-.eyebrow{font-size:.72rem;letter-spacing:.12em;color:var(--muted);font-weight:700}
-.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
-
-/* home */
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-.stats{display:flex;gap:18px}
-.stat b{display:block;font-family:var(--f-mono);font-size:1.3rem;line-height:1.2}
-.stat span{font-size:.72rem;color:var(--muted)}
-.starts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px}
-.btn{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:14px;text-align:left;display:flex;flex-direction:column;gap:2px}
-.btn small{color:var(--muted);font-size:.78rem}
-.btn.primary{grid-column:1/-1;background:var(--accent);border-color:var(--accent);color:#fff;padding:18px}
-:root[data-theme="dark"] .btn.primary{color:#141917}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.primary{color:#141917}}
-.btn.primary small{color:inherit;opacity:.8}
-.btn.primary strong{font-size:1.15rem}
-.btn:disabled{opacity:.45;cursor:default}
-.cats{display:flex;flex-direction:column;border-top:1px solid var(--line)}
-.cat{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;padding:12px 4px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left}
-.cat .nm{font-weight:700;font-size:.95rem}
-.cat .ct{font-size:.78rem;color:var(--muted)}
-.bar{grid-column:1/-1;height:5px;border-radius:3px;background:var(--line);overflow:hidden}
-.bar i{display:block;height:100%;background:var(--accent)}
-.sec-t{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px}
-.sec-t h2{font-size:.95rem;margin:0}
-.link{border:0;background:none;color:var(--muted);font-size:.8rem;text-decoration:underline;padding:4px}
-.confirm{margin-top:10px;padding:12px;border-radius:10px;background:var(--ng-soft);display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.85rem}
-.confirm button{border:1px solid var(--ng);background:none;color:var(--ng);border-radius:8px;padding:4px 12px}
-.note{font-size:.75rem;color:var(--muted);margin-top:24px}
-
-/* quiz */
-.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
-.qtop .x{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px;font-size:.85rem}
-.prog{flex:1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
-.prog i{display:block;height:100%;background:var(--accent);transition:width .25s}
-.tag{display:inline-flex;gap:8px;align-items:center;font-size:.75rem;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:2px 10px;font-weight:700}
-.qtext{font-size:1.05rem;font-weight:700;margin:12px 0 6px;line-height:1.75}
-.req{font-size:.85rem;color:var(--muted);margin-bottom:14px}
-.req b{color:var(--accent)}
-.opts{display:flex;flex-direction:column;gap:8px}
-.opt{display:grid;grid-template-columns:28px 1fr 20px;gap:10px;align-items:start;text-align:left;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:12px}
-.opt .lt{font-family:var(--f-mono);font-weight:600;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:.85rem}
-.opt .mk{font-weight:700;font-size:1rem;text-align:center}
-.opt.sel{border-color:var(--accent);background:var(--accent-soft)}
-.opt.sel .lt{background:var(--accent);border-color:var(--accent);color:var(--surface)}
-.opt.right{border-color:var(--ok);background:var(--ok-soft)}
-.opt.right .lt{background:var(--ok);border-color:var(--ok);color:var(--surface)}
-.opt.wrong{border-color:var(--ng);background:var(--ng-soft)}
-.opt.wrong .lt{background:var(--ng);border-color:var(--ng);color:var(--surface)}
-.opt.right .mk{color:var(--ok)} .opt.wrong .mk{color:var(--ng)}
-.opt:disabled{cursor:default}
-.fb{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line)}
-.fb .v{font-weight:700;font-size:1.05rem;margin-bottom:4px}
-.fb .v.ok{color:var(--ok)} .fb .v.ng{color:var(--ng)}
-.fb p{margin:6px 0 0;font-size:.92rem}
-.dock{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);
-  padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
-.dock .in{max-width:640px;margin:0 auto}
-.go{width:100%;border:0;border-radius:12px;padding:15px;background:var(--accent);color:var(--surface);font-weight:700;font-size:1rem}
-.go:disabled{opacity:.4;cursor:default}
-
-/* result */
-.score{display:flex;align-items:baseline;gap:8px;margin:10px 0 4px}
-.score b{font-family:var(--f-mono);font-size:3rem;line-height:1}
-.score span{color:var(--muted)}
-.rlist{list-style:none;padding:0;margin:18px 0;border-top:1px solid var(--line)}
-.rlist li{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:.88rem}
-.rlist .ok{color:var(--ok);font-weight:700} .rlist .ng{color:var(--ng);font-weight:700}
-.rlist small{display:block;color:var(--muted);font-size:.72rem}
-.row{display:flex;gap:10px;flex-wrap:wrap}
-.row .btn{flex:1;min-width:140px;align-items:center;text-align:center}
-/* reference */
-.tabs{display:flex;gap:6px;margin:4px 0 14px}
-.tabs button{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px;font-weight:700;font-size:.9rem;color:var(--muted)}
-.tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--surface)}
-.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-bottom:8px}
-.legend b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;margin-right:4px;font-weight:700}
-.mo{background:var(--ok-soft);color:var(--ok)} .mt{background:var(--warn-soft);color:var(--warn)} .mx{color:var(--muted)}
-.mask-t{display:flex;align-items:center;gap:8px;font-size:.88rem;margin:6px 0 10px;cursor:pointer}
-.mask-t input{width:18px;height:18px;accent-color:var(--accent)}
-.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-table.spec{border-collapse:separate;border-spacing:0;font-size:.8rem;min-width:570px}
-.spec th,.spec td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:center}
-.spec thead th{font-size:.66rem;line-height:1.3;color:var(--muted);font-weight:700;vertical-align:bottom;min-width:50px}
-.spec tbody th{position:sticky;left:0;background:var(--surface);text-align:left;padding:6px 8px;font-weight:700;width:112px;min-width:112px;max-width:112px;font-size:.74rem;line-height:1.35;border-right:1px solid var(--line);z-index:1}
-.spec tbody th small{display:block;font-weight:400;color:var(--muted);font-size:.66rem}
-.spec thead th:first-child{position:sticky;left:0;background:var(--surface);z-index:2}
-.spec tr.grp td,.spec tr.grp th{background:var(--accent-soft);color:var(--accent);font-size:.7rem;letter-spacing:.08em;text-align:left;padding:4px 8px}
-.spec td.c{font-weight:700;font-size:.95rem;cursor:default}
-.spec td.masked{background:var(--bg);color:transparent;cursor:pointer}
-.spec td.masked::after{content:"?";color:var(--muted);font-weight:400}
-.spec td.masked.c{position:relative}
-.inf{display:flex;flex-direction:column;gap:10px}
-.inf-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:4px}
-.inf-card h3{margin:0;font-size:.98rem}
-.inf-card .k{font-size:.7rem;color:var(--muted);letter-spacing:.06em;margin-right:6px}
-.inf-card .rx{font-weight:700;color:var(--accent)}
-.inf-card .pt{font-size:.82rem;color:var(--muted)}
-.inf-card.hide .rx span:last-child{background:var(--accent-soft);color:transparent;border-radius:4px;cursor:pointer}
-.spec-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.btn.alt{background:var(--accent-soft);border-color:var(--accent)}
-.btn.alt strong{color:var(--accent)}
-.brand{display:flex;gap:12px;align-items:center}
-.brand img{border-radius:12px;flex:none}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}nav{border-bottom:1px solid var(--line)}nav .w{display:flex;gap:4px;overflow-x:auto}
+nav button{border:0;border-radius:0;color:var(--sub);padding:10px 14px;flex:none;border-bottom:4px solid transparent}nav button[aria-current=page]{color:var(--cv);border-color:var(--cv)}
+.hero{background:var(--band);color:#fff}.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(22px,3.5vw,44px)}
+#field{display:block;width:100%;max-width:440px;margin:auto}
+.hero p{color:#e5daf6}.big{font-size:clamp(48px,8vw,84px);font-weight:900;line-height:1;color:#fff}.big small{font-size:18px;font-weight:700;margin-left:6px}
+.hero button{border-color:#fff;color:#fff}.hero button.p{background:#fff;color:#46217c}.hero :focus-visible{outline-color:#ffb3cb}
+.st{display:flex;flex-wrap:wrap;gap:4px 20px;margin:14px 0 18px;font-weight:700}.st span::before{content:"";display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:7px;vertical-align:-1px;background:var(--d);border:2px solid var(--b,var(--d))}
+@media(max-width:600px){.hero .w{grid-template-columns:minmax(0,1fr)}#field{max-width:270px;grid-row:2}}
+section{padding-block:30px}
 </style>
-
-</head>
-<body>
-<div class="wrap">
-  <!-- HOME -->
-  <section id="home">
-    <div class="head">
-      <div class="brand"><img src="icon.svg" alt="" width="52" height="52"><div>
-        <div class="eyebrow">抗菌化学療法認定薬剤師 試験対策</div>
-        <h1>抗菌薬スキマ演習</h1>
-      </div></div>
-      <div class="stats">
-        <div class="stat"><b id="sToday">0</b><span>今日の解答</span></div>
-        <div class="stat"><b id="sAcc">–</b><span>正答率</span></div>
-        <div class="stat"><b id="sSeen">0</b><span>/<span id="sTotal">0</span> 問</span></div>
-      </div>
-    </div>
-    <div class="starts">
-      <button class="btn primary" id="go5"><strong>5問だけ解く</strong><small>約3分 · 未解答と苦手を優先して出題</small></button>
-      <button class="btn" id="go10"><strong>10問</strong><small>約6分</small></button>
-      <button class="btn" id="goWeak"><strong>苦手復習</strong><small id="weakN">0問</small></button>
-    </div>
-    <div class="sec-t"><h2>弱点強化：スペクトル</h2></div>
-    <div class="starts">
-      <button class="btn alt" id="goSpec"><strong>スペクトル特訓</strong><small>薬×菌・感染症×薬を5問</small></button>
-      <button class="btn alt" id="goRef"><strong>早見表</strong><small>表を見る・隠して暗記</small></button>
-    </div>
-    <div class="sec-t"><h2>領域から選ぶ</h2><span class="eyebrow">正答率</span></div>
-    <div class="cats" id="cats"></div>
-    <div style="margin-top:14px;text-align:right">
-      <button class="link" id="resetBtn">学習記録をリセット</button>
-    </div>
-    <div class="confirm" id="resetBox" hidden>記録をすべて消去しますか？
-      <button id="resetYes">消去する</button><button id="resetNo" style="border-color:var(--muted);color:var(--muted)">やめる</button>
-    </div>
-    <p class="note">問題はオリジナル作成です。出題形式は認定試験に合わせ「5肢から正しいものを2つ選ぶ」形式が中心。最新のガイドライン改訂は必ず原典で確認してください。記録はこの端末のブラウザにのみ保存されます。</p>
-  </section>
-
-  <!-- QUIZ -->
-  <section id="quiz" hidden>
-    <div class="qtop">
-      <button class="x" id="quit">✕ 終了</button>
-      <div class="prog"><i id="progBar"></i></div>
-      <span class="mono" id="progTxt">1/5</span>
-    </div>
-    <span class="tag" id="qTag"></span>
-    <div class="qtext" id="qText"></div>
-    <div class="req" id="qReq"></div>
-    <div class="opts" id="opts"></div>
-    <div class="fb" id="fb" hidden></div>
-  </section>
-
-  <!-- REFERENCE -->
-  <section id="ref" hidden>
-    <div class="qtop"><button class="x" id="refBack">← ホーム</button><span class="eyebrow">スペクトル早見表</span></div>
-    <div class="tabs"><button id="tabSpec" class="on">抗菌薬 × 菌</button><button id="tabInf">感染症 × 第一選択</button></div>
-    <div id="pSpec">
-      <div class="legend"><span><b class="mo">○</b>有効</span><span><b class="mt">△</b>一部有効・耐性が多い・主役ではない</span><span><b class="mx">×</b>無効</span></div>
-      <label class="mask-t" for="maskChk"><input type="checkbox" id="maskChk">隠して暗記（マスをタップでめくる）</label>
-      <div class="tbl-wrap"><table class="spec" id="specT"></table></div>
-      <p class="note" style="margin-top:10px">表は横にスクロールできます。○△×は学習用の大まかな目安です。実際の選択は施設のアンチバイオグラムと感受性結果で判断します。</p>
-    </div>
-    <div id="pInf" hidden>
-      <label class="mask-t" for="maskInf"><input type="checkbox" id="maskInf">治療薬を隠して暗記（タップでめくる）</label>
-      <div class="inf" id="infList"></div>
-      <p class="note">代表的な経験的治療の一例です。重症度、耐性菌リスク、アレルギー、施設の感受性データで変わります。</p>
-    </div>
-  </section>
-
-  <!-- RESULT -->
-  <section id="result" hidden>
-    <div class="eyebrow">結果</div>
-    <div class="score"><b id="rScore">0</b><span id="rOf">/ 5 問正解</span></div>
-    <div id="rMsg" style="color:var(--muted);font-size:.9rem"></div>
-    <ul class="rlist" id="rList"></ul>
-    <div class="row">
-      <button class="btn" id="rAgain"><strong>もう5問</strong></button>
-      <button class="btn" id="rWeak"><strong>間違いを復習</strong></button>
-      <button class="btn" id="rHome"><strong>ホーム</strong></button>
-    </div>
-  </section>
-</div>
-
-<div class="dock" id="dock" hidden><div class="in"><button class="go" id="goBtn" disabled>回答する</button></div></div>
-
-<script>
-const CATS=["PK/PD・TDM","耐性菌・MRSA","呼吸器・尿路","中枢・血流・敗血症","皮膚・骨・腹腔","真菌・ウイルス・結核","性感染症","相互作用・副作用・特殊集団","適正使用・感染対策","スペクトル基礎","感染症別の第一選択"];
-const Q=[
-// PK/PD・TDM
-{c:0,q:"効果が主に%T>MIC（time above MIC）と相関する抗菌薬はどれか。",o:["メロペネム","ゲンタマイシン","セファゾリン","レボフロキサシン","ダプトマイシン"],a:[0,2],e:"β-ラクタム系（カルバペネム、セフェム、ペニシリン）は時間依存性で%T>MICが指標。アミノグリコシド系・ダプトマイシンはCmax/MIC（濃度依存性）、キノロン系はAUC/MICまたはCmax/MICが指標。"},
-{c:0,q:"アミノグリコシド系薬を1日1回投与する根拠として正しいものはどれか。",o:["グラム陰性桿菌に対してPAE（postantibiotic effect）を有する","時間依存性に殺菌作用を示す","Cmax/MICが効果の指標となる","トラフ値を高く維持するほど効果が上がる","主に肝代謝で消失する"],a:[0,2],e:"濃度依存性の殺菌作用とPAEにより、1回量を大きくして投与間隔を空ける方が効果的。トラフ値の上昇は腎毒性・耳毒性のリスクとなる。主に腎排泄。"},
-{c:0,q:"バンコマイシン（MRSA感染症）のTDMについて正しいものはどれか。",o:["初回は25〜30 mg/kgの負荷投与を考慮する","目標AUCは400〜600 μg·h/mLが推奨される","主に肝臓で代謝されるため肝機能で用量を調節する","目標AUCは800 μg·h/mL以上である","ピーク値のみで投与設計を行う"],a:[0,1],e:"国内のTDMガイドライン（2022）ではAUCガイドの投与設計が推奨され、初期目標AUCは400〜600。早期に目標濃度へ到達させるため負荷投与を考慮する。腎排泄型。"},
-{c:0,q:"テイコプラニンについて正しいものはどれか。",o:["半減期が長いため負荷投与が必要である","通常のトラフ目標値は15〜30 μg/mLである","タンパク結合率が低い（約10%）","TDMはAUCガイドが標準である","腎機能低下時も用量調節は不要である"],a:[0,1],e:"半減期が非常に長く、定常状態到達が遅いため初期に負荷投与を行う。タンパク結合率は約90%と高い。重症・複雑性感染症ではトラフ20 μg/mL以上を目標とする。腎排泄型のため腎機能で調節する。"},
-{c:0,q:"アミノグリコシド系薬の副作用・TDMについて正しいものはどれか。",o:["ゲンタマイシンのトラフ値は1 μg/mL未満を目標とする","ピーク/MIC 8〜10以上を目標とする","腎障害は不可逆的であることが多い","耳毒性は可逆的であることが多い","トラフ値は投与終了直後に採血する"],a:[0,1],e:"腎障害は中止で回復することが多いが、耳毒性（聴覚・前庭）は不可逆的になりやすい。トラフは次回投与直前、ピークは点滴終了30分〜1時間後に採血する。"},
-{c:0,q:"ボリコナゾールについて正しいものはどれか。",o:["CYP2C19遺伝子多型の影響を受ける","トラフ値は1〜4 μg/mL程度を目安とする","線形の薬物動態を示す","腎機能低下時は経口剤の減量が必要である","効果判定はピーク値で行う"],a:[0,1],e:"非線形の薬物動態を示し、CYP2C19のpoor metabolizerでは血中濃度が上昇しやすい。トラフ1以上で有効性、4程度以上で肝障害・視覚障害等の副作用が増える。静注剤の添加物（SBECD）は腎機能低下時に注意するが、経口剤は腎機能で調節しない。"},
-{c:0,q:"68歳男性、体重67 kg、血清クレアチニン0.74 mg/dL。Cockcroft-Gault式によるクレアチニンクリアランスに最も近いのはどれか。1つ選べ。",o:["約45 mL/min","約65 mL/min","約77 mL/min","約91 mL/min","約110 mL/min"],a:[3],e:"Ccr＝(140−年齢)×体重／(72×Scr)＝(140−68)×67／(72×0.74)≒90.5 mL/min。女性ではさらに×0.85（この患者が女性なら約77）。"},
-{c:0,q:"腎機能良好（Ccr約90 mL/min）な腹膜炎患者にSBT/ABPC 3 g×2回/日を投与中、CRPが上昇。バイタルは安定し、培養はE. faecalisのみ。最も適切な提案はどれか。1つ選べ。",o:["SBT/ABPCを3 g×4回/日に増量する","1回6 gに増やし1日2回のまま投与する","直ちにメロペネムへ変更する","バンコマイシンを追加する","SBT/ABPCを1.5 g×2回/日に減量する"],a:[0],e:"SBT/ABPCは時間依存性（%T>MIC）で腎排泄型。腎機能が良好な患者では1日2回では不足しやすく、投与回数を増やす。原因菌がE. faecalis（ABPC感受性が多い）で全身状態が安定していれば、安易な広域化は不要。"},
-// 耐性菌・MRSA
-{c:1,q:"抗MRSA薬について正しいものはどれか。",o:["ダプトマイシンは肺サーファクタントで不活化されるため肺炎に用いない","リネゾリドは長期投与で血小板減少を起こしやすい","ダプトマイシンはCK上昇を起こさない","リネゾリドは腎機能に応じた減量が必須である","テイコプラニンはバンコマイシンより腎障害が多い"],a:[0,1],e:"ダプトマイシンはCK上昇（横紋筋障害）に注意し、週1回程度CKを測定する。リネゾリドは腎機能による用量調節不要で、14日を超える投与で骨髄抑制が増える。テイコプラニンはバンコマイシンより腎障害が少ないとされる。"},
-{c:1,q:"黄色ブドウ球菌菌血症の管理について正しいものはどれか。",o:["陰性化確認のためフォローアップ血液培養を行う","心エコーで感染性心内膜炎を評価する","カテーテル関連の場合もカテーテル温存が原則である","合併症がなくても治療期間は7日で十分である","MSSAでもバンコマイシンが第一選択である"],a:[0,1],e:"S. aureus菌血症では血培陰性化の確認、心エコー、感染巣（カテーテル等）の除去が必須。非複雑性でも陰性化から少なくとも14日間。MSSAにはセファゾリン等のβ-ラクタムがバンコマイシンより優れる。"},
-{c:1,q:"ESBL産生大腸菌について正しいものはどれか。",o:["セファマイシン系（セフメタゾール）は治療選択肢となり得る","重症例ではカルバペネム系が推奨される","第3世代セフェム系で確実に治療できる","ESBLはクラブラン酸で阻害されない","ESBL遺伝子は染色体上にあり菌種間で伝播しない"],a:[0,1],e:"ESBLは第3世代セフェムを分解するが、セファマイシン系やカルバペネム系には安定。クラブラン酸などのβ-ラクタマーゼ阻害薬で阻害される点がAmpCとの違い。多くはプラスミド性で伝播する。"},
-{c:1,q:"AmpC型β-ラクタマーゼについて正しいものはどれか。",o:["Enterobacter属は染色体性AmpCを有する","セフェピムはAmpCに比較的安定である","クラブラン酸で阻害される","カルバペネムを効率よく分解する","AmpC産生菌には第3世代セフェムが最適である"],a:[0,1],e:"Enterobacter属、Citrobacter freundii、Serratia属などは染色体性AmpCを持ち、第3世代セフェム投与中に脱抑制変異株が選択されやすい。クラブラン酸では阻害されない。"},
-{c:1,q:"カルバペネム耐性腸内細菌目細菌（CRE）について正しいものはどれか。",o:["国内ではIMP型メタロβ-ラクタマーゼ産生株が多い","セフタジジム/アビバクタムはメタロβ-ラクタマーゼ単独産生株には無効である","国内ではKPC型が最も多い","感染症法では5類定点把握疾患である","メタロβ-ラクタマーゼはアビバクタムで阻害される"],a:[0,1],e:"国内のカルバペネマーゼはIMP型が主体。アビバクタムはKPC・OXA-48等を阻害するがメタロβ-ラクタマーゼは阻害しない。CRE感染症は5類全数把握疾患。"},
-{c:1,q:"バンコマイシン耐性腸球菌（VRE）について正しいものはどれか。",o:["VanB型はテイコプラニン感受性を示す","リネゾリドは治療選択肢となる","VanA型はテイコプラニン感受性を示す","E. faecalisに比べE. faeciumでは頻度が低い","保菌者は全例で除菌治療を行う"],a:[0,1],e:"VanA型はバンコマイシン・テイコプラニン両方に耐性、VanB型はバンコマイシンのみ耐性。VREの多くはE. faecium。治療はリネゾリドやダプトマイシン。保菌のみなら治療せず接触予防策で対応する。"},
-{c:1,q:"緑膿菌について正しいものはどれか。",o:["多剤耐性緑膿菌（MDRP）はカルバペネム・アミカシン・キノロンの3系統に耐性を示す","セフトリアキソンは緑膿菌に無効である","スルバクタム/アンピシリンが有効である","セフェピムは緑膿菌に無効である","アズトレオナムは緑膿菌に無効である"],a:[0,1],e:"抗緑膿菌活性をもつのはTAZ/PIPC、CAZ、CFPM、カルバペネム（ERPM除く）、AZT、キノロン、アミノグリコシドなど。CTRXやSBT/ABPCは無効。"},
-// 呼吸器・尿路
-{c:2,q:"マイコプラズマ肺炎について正しいものはどれか。",o:["β-ラクタム系薬は無効である","マクロライド耐性株にはテトラサイクリン系やキノロン系を用いる","グラム染色で容易に確認できる","高齢者に多い","尿中抗原検査で診断する"],a:[0,1],e:"細胞壁をもたないためβ-ラクタム系は無効で、グラム染色でも染まらない。若年者に多い。8歳未満の小児ではテトラサイクリン系の歯牙着色に注意する。"},
-{c:2,q:"レジオネラ肺炎について正しいものはどれか。",o:["尿中抗原検査は主に血清群1を検出する","治療はキノロン系またはマクロライド系が中心である","通常の血液寒天培地で容易に発育する","ヒト-ヒト感染が主な感染経路である","β-ラクタム系薬が有効である"],a:[0,1],e:"尿中抗原は血清群1以外では偽陰性になり得る。培養にはBCYE-α培地が必要。感染経路は汚染水のエアロゾル吸入で、ヒト-ヒト感染は基本的にない。細胞内寄生菌のためβ-ラクタムは無効。"},
-{c:2,q:"誤嚥性肺炎について正しいものはどれか。",o:["スルバクタム/アンピシリンが選択肢となる","嫌気性菌を含む口腔内常在菌が関与する","全例でカルバペネム系が第一選択である","予防に口腔ケアは無効である","原因菌はほとんどが緑膿菌である"],a:[0,1],e:"口腔レンサ球菌や嫌気性菌が主体。耐性菌リスクがなければSBT/ABPCなど。口腔ケアや嚥下評価が再発予防に重要。"},
-{c:2,q:"尿路感染症について正しいものはどれか。",o:["妊婦の無症候性細菌尿は治療対象である","単純性膀胱炎の原因菌は大腸菌が最多である","高齢者の無症候性細菌尿は全例治療する","モキシフロキサシンは尿路移行に優れる","ESBL産生菌にはセフトリアキソンが第一選択である"],a:[0,1],e:"無症候性細菌尿の治療対象は妊婦と、出血を伴う泌尿器科処置前など。モキシフロキサシンは尿中排泄率が低く尿路感染症には不向き。"},
-// 中枢・血流・敗血症
-{c:3,q:"成人の細菌性髄膜炎の初期治療について正しいものはどれか。",o:["50歳以上ではリステリアを考慮しアンピシリンを追加する","デキサメタゾンは抗菌薬の投与前または同時に開始する","セファゾリンは髄液移行が良好である","腰椎穿刺の結果を待ってから抗菌薬を開始する","リステリアにはセフェム系が有効である"],a:[0,1],e:"経験的治療はCTRX（またはCTX）＋VCMが基本で、50歳以上や免疫不全ではABPCを追加。リステリアはセフェム系に自然耐性。抗菌薬開始を遅らせてはならない。"},
-{c:3,q:"敗血症の初期対応について正しいものはどれか。",o:["抗菌薬投与前に血液培養を2セット以上採取する","敗血症性ショックでは認識後1時間以内を目標に抗菌薬を投与する","血液培養は1セットで十分である","初期は狭域抗菌薬で開始し、培養結果を見て広域化する","β-ラクタム系の投与時間を延長する方法は検討されない"],a:[0,1],e:"初期は想定菌を十分カバーする広域治療で開始し、培養結果でde-escalationする。β-ラクタムの持続・延長投与も選択肢として扱われる（J-SSCG 2024）。"},
-{c:3,q:"発熱性好中球減少症（FN）について正しいものはどれか。",o:["初期治療は抗緑膿菌活性をもつβ-ラクタム単剤が基本である","好中球数500/μL未満、または48時間以内に500/μL未満が予測される状態を指す","全例で初期から抗MRSA薬の併用が必須である","セフトリアキソン単剤が標準治療である","MASCCスコアが低いほど低リスクである"],a:[0,1],e:"CFPM、TAZ/PIPC、MEPMなどが選択肢。抗MRSA薬はカテーテル感染疑い、血行動態不安定などの場合に追加。MASCCスコアは21点以上が低リスク（高いほど低リスク）。"},
-{c:3,q:"感染性心内膜炎について正しいものはどれか。",o:["E. faecalisにはアンピシリン＋セフトリアキソン併用が選択肢となる","血液培養は抗菌薬投与前に3セット以上採取する","経胸壁心エコーで疣贅がなければ除外できる","人工弁の心内膜炎は自然弁より治療期間が短い","MSSAにはクリンダマイシン単剤で治療する"],a:[0,1],e:"経胸壁心エコーの感度は限られ、疑いが強ければ経食道心エコーを行う。人工弁IEは6週間以上と長期。MSSAにはCEZや抗ブドウ球菌ペニシリンを用いる。"},
-// 皮膚・骨・腹腔
-{c:4,q:"壊死性筋膜炎について正しいものはどれか。",o:["緊急の外科的デブリドマンが必要である","A群溶連菌ではクリンダマイシン併用で毒素産生抑制を図る","抗菌薬のみで治癒することが多い","皮膚所見に比べて疼痛は軽いことが多い","CRP値のみで診断が確定する"],a:[0,1],e:"皮膚所見に不釣り合いな強い疼痛が特徴。治療の基本は早期の外科的処置と広域抗菌薬。A群溶連菌ではPCG＋CLDM（タンパク合成阻害による毒素抑制）。"},
-{c:4,q:"犬・猫咬傷について正しいものはどれか。",o:["アモキシシリン/クラブラン酸が第一選択である","Pasteurella multocidaが代表的な原因菌である","セファレキシンでPasteurellaを確実にカバーできる","破傷風の予防は不要である","猫咬傷は犬咬傷より感染リスクが低い"],a:[0,1],e:"第1世代セフェムやCLDMはPasteurellaへの活性が弱い。猫咬傷は深い刺創になりやすく感染リスクが高い。破傷風トキソイド接種歴の確認が必要。脾摘患者の犬咬傷ではCapnocytophagaに注意。"},
-{c:4,q:"つつが虫病・日本紅斑熱について正しいものはどれか。",o:["テトラサイクリン系が第一選択である","β-ラクタム系薬は無効である","刺し口（痂皮）は通常みられない","原因微生物はウイルスである","治療は確定診断を待ってから開始する"],a:[0,1],e:"リケッチア（細胞内寄生菌）による感染症。刺し口の黒色痂皮が診断の手がかり。重症化しうるため疑った時点でミノサイクリン等を開始する。日本紅斑熱の重症例ではキノロン併用も検討される。"},
-{c:4,q:"化膿性関節炎・骨髄炎について正しいものはどれか。",o:["化膿性関節炎の原因菌は黄色ブドウ球菌が最多である","骨髄炎の治療期間は通常6週間程度である","淋菌性関節炎は高齢者に多い","診断に関節穿刺は不要である","経口抗菌薬は一切使用できない"],a:[0,1],e:"関節穿刺による関節液のグラム染色・培養が診断の要。淋菌性関節炎は性的活動性の高い若年者に多い。バイオアベイラビリティの高い経口薬への切り替えも行われる。"},
-{c:4,q:"二次性腹膜炎など腹腔内感染症について正しいものはどれか。",o:["Bacteroides fragilisのクリンダマイシン耐性率は高い","メトロニダゾールは嫌気性菌に有効である","セフメタゾールでE. faecalisもカバーできる","ドレナージは不要である","セフトリアキソン単剤で嫌気性菌もカバーできる"],a:[0,1],e:"B. fragilisはCLDM耐性が多く、腹腔内感染では推奨されない。セフェム系は腸球菌に無効。感染源コントロール（ドレナージ・手術）が治療の基本。"},
-{c:4,q:"Clostridioides difficile感染症（CDI）について正しいものはどれか。",o:["芽胞にはアルコール手指消毒が無効で、流水と石けんで手洗いする","初発例ではバンコマイシン経口またはフィダキソマイシンを用いる","バンコマイシン点滴静注が有効である","下痢のない保菌者も治療する","プロトンポンプ阻害薬はリスク因子ではない"],a:[0,1],e:"VCMは静注では腸管内に移行しないため経口で用いる。無症候性保菌者は治療しない。PPIや抗菌薬曝露はCDIのリスク因子。"},
-{c:4,q:"H. pylori除菌療法（国内）について正しいものはどれか。",o:["一次除菌は酸分泌抑制薬＋アモキシシリン＋クラリスロマイシンである","二次除菌はクラリスロマイシンをメトロニダゾールに変更する","一次除菌でメトロニダゾールを用いるのが標準である","除菌判定は除菌終了直後に行う","ボノプラザンは除菌療法に使用できない"],a:[0,1],e:"PPIまたはボノプラザン（P-CAB）とAMPC、CAMの3剤7日間。除菌判定は終了後4週以降に尿素呼気試験などで行う。"},
-// 真菌・ウイルス・結核
-{c:5,q:"カンジダ血症について正しいものはどれか。",o:["眼科診察で眼内炎を評価する","血液培養陰性化と症状改善から14日間治療する","Candida kruseiはフルコナゾール感受性である","中心静脈カテーテルは原則温存する","エキノキャンディン系は眼内・髄液移行が良好である"],a:[0,1],e:"C. kruseiはFLCZに自然耐性、C. glabrataは低感受性が多い。CVCは可能な限り抜去。エキノキャンディンは初期治療の第一選択だが眼内・髄液移行は不良。"},
-{c:5,q:"深在性糸状菌症について正しいものはどれか。",o:["侵襲性アスペルギルス症の第一選択はボリコナゾールである","ムーコル症にボリコナゾールは無効である","アスペルギルスガラクトマンナン抗原はカンジダ症の診断に用いる","フルコナゾールはアスペルギルスに有効である","リポソーマルアムホテリシンBは腎障害を起こさない"],a:[0,1],e:"ムーコル症にはL-AMB（またはイサブコナゾール等）を用いる。FLCZは糸状菌に無効。L-AMBは従来製剤より軽減されたが腎障害・低K血症に注意。"},
-{c:5,q:"ニューモシスチス肺炎（PCP）について正しいものはどれか。",o:["治療の第一選択はST合剤である","HIV患者でPaO2<70 mmHgの場合はステロイド併用が推奨される","β-D-グルカンは上昇しない","ST合剤は高カリウム血症を起こさない","培養で容易に分離できる"],a:[0,1],e:"β-D-グルカンは上昇することが多く補助診断に用いる。培養はできずPCRや染色で診断。ST合剤ではトリメトプリムによる高K血症、骨髄抑制、皮疹に注意。"},
-{c:5,q:"帯状疱疹の抗ウイルス薬について正しいものはどれか。",o:["アメナメビルは腎機能による用量調節が不要である","アシクロビルは腎機能低下時に減量しないと精神神経症状を起こしやすい","発症72時間を過ぎてからの開始が推奨される","バラシクロビルはアシクロビルよりバイオアベイラビリティが低い","ファムシクロビルはアシクロビルのプロドラッグである"],a:[0,1],e:"アメナメビルは主に糞中排泄。ACV/VACVは腎排泄型で、腎機能低下や高齢者では脳症に注意。早期（72時間以内）の開始が望ましい。ファムシクロビルはペンシクロビルのプロドラッグ。"},
-{c:5,q:"抗インフルエンザ薬について正しいものはどれか。",o:["バロキサビルは単回経口投与である","ペラミビルは静注製剤である","ザナミビルは経口錠剤である","発症96時間以降の開始が最も効果的である","オセルタミビルは腎機能による用量調節が不要である"],a:[0,1],e:"ザナミビルは吸入薬。発症48時間以内の開始が基本。オセルタミビルは腎排泄型で腎機能低下時は減量する。バロキサビルは耐性変異（I38T等）の出現に注意。"},
-{c:5,q:"抗結核薬について正しいものはどれか。",o:["イソニアジドの末梢神経障害予防にビタミンB6を併用する","エタンブトールは視神経障害を起こす","リファンピシンはCYP3A4を阻害する","ピラジナミドは血清尿酸値を低下させる","標準治療期間は3か月である"],a:[0,1],e:"標準治療はINH・RFP・PZA・EBの2か月＋INH・RFPの4か月（計6か月）。RFPはCYPの強力な誘導薬。PZAは高尿酸血症を起こす。"},
-// 性感染症
-{c:6,q:"梅毒について正しいものはどれか。",o:["早期梅毒ではベンザチンペニシリンG 240万単位の単回筋注が選択肢となる","治療開始後24時間以内に発熱などのJarisch-Herxheimer反応がみられることがある","RPRは治療効果判定に使えない","TP抗体は治療後速やかに陰性化する","神経梅毒でも経口アモキシシリンで十分である"],a:[0,1],e:"治療効果判定にはRPRなど非トレポネーマ検査の定量値の低下を用いる。TP抗体は治療後も陽性が持続しやすい。神経梅毒はPCG大量静注が基本。"},
-{c:6,q:"淋菌感染症について正しいものはどれか。",o:["セフトリアキソン1 gの単回静注が推奨される","クラミジアの合併を考慮する","キノロン系への感受性率は高い","経口セフェム系が第一選択である","咽頭感染は治療不要である"],a:[0,1],e:"淋菌はキノロン耐性率が高く、経口セフェムも耐性化が進んでいる。咽頭感染は無症状でも感染源となるため治療する。クラミジアの同時検査・治療を考慮する。"},
-// 相互作用・副作用・特殊集団
-{c:7,q:"抗菌薬の相互作用について正しいものはどれか。",o:["カルバペネム系はバルプロ酸の血中濃度を低下させる（併用禁忌）","キノロン系はMg・Al含有制酸剤とキレートを形成する","リファンピシンはCYP3A4を阻害する","リネゾリドにはMAO阻害作用がない","テトラサイクリン系は鉄剤と併用しても吸収が低下しない"],a:[0,1],e:"カルバペネムとバルプロ酸の併用では、てんかん発作の再発リスクがある。キノロン系・テトラサイクリン系は金属カチオンでキレートを形成し吸収が低下する。リネゾリドはMAO阻害作用をもち、セロトニン作動薬との併用に注意。"},
-{c:7,q:"抗微生物薬の副作用について正しいものはどれか。",o:["セフトリアキソンはカルシウム含有輸液との配合で沈殿を生じる","ST合剤は高カリウム血症を起こすことがある","メトロニダゾール服用中の飲酒は問題ない","テトラサイクリン系は8歳未満でも歯牙着色を起こさない","アミノグリコシド系は耳毒性を起こさない"],a:[0,1],e:"CTRXは新生児でCa含有製剤との併用が禁忌。メトロニダゾールはジスルフィラム様作用があり飲酒を避ける。長期投与では末梢神経障害にも注意。"},
-{c:7,q:"腎機能低下時に用量調節が通常不要な薬剤はどれか。",o:["セフトリアキソン","リネゾリド","レボフロキサシン","メロペネム","アシクロビル"],a:[0,1],e:"CTRXは胆汁排泄と腎排泄の両経路をもつため通常調節不要。LZDも腎機能で調節しない。LVFX、MEPM、ACVは腎排泄型で減量が必要。"},
-{c:7,q:"妊婦に比較的安全に使用できる抗菌薬はどれか。",o:["アモキシシリン","セファレキシン","ミノサイクリン","レボフロキサシン","ST合剤（妊娠末期）"],a:[0,1],e:"ペニシリン系・セフェム系は妊婦に比較的安全とされる。テトラサイクリン系は胎児の歯牙着色・骨発育、キノロン系は関節障害の懸念、ST合剤は妊娠末期で核黄疸のリスクがある。"},
-// 適正使用・感染対策
-{c:8,q:"急性気道感染症への抗菌薬使用（抗微生物薬適正使用の手引き）について正しいものはどれか。",o:["感冒には抗菌薬を投与しない","A群溶連菌による咽頭炎にはアモキシシリンを10日間投与する","百日咳を除く急性気管支炎には全例マクロライドを投与する","軽症の急性鼻副鼻腔炎は初期からキノロン系を投与する","膿性鼻汁は細菌感染の確実な証拠である"],a:[0,1],e:"感冒、軽症の急性鼻副鼻腔炎、百日咳を除く急性気管支炎には抗菌薬投与を行わないことが推奨される。膿性鼻汁はウイルス感染でもみられる。"},
-{c:8,q:"空気感染予防策が必要な感染症はどれか。",o:["麻疹","結核","インフルエンザ","風疹","ノロウイルス胃腸炎"],a:[0,1],e:"空気感染：結核・麻疹・水痘（播種性帯状疱疹を含む）。飛沫感染：インフルエンザ・風疹・ムンプスなど。ノロウイルスは接触感染（嘔吐物のエアロゾルにも注意）。"},
-{c:8,q:"ノロウイルス対策について正しいものはどれか。",o:["嘔吐物の処理には0.1%次亜塩素酸ナトリウムを用いる","アルコールでは消毒効果が不十分である","空気感染予防策が基本である","症状消失後は便中にウイルスが排泄されない","クロルヘキシジンが有効である"],a:[0,1],e:"エンベロープをもたないためアルコールやクロルヘキシジンの効果は乏しい。症状消失後も1週間以上便中に排泄されることがあり、手洗いの継続が重要。"},
-// ===== 追加分 =====
-// PK/PD・TDM
-{c:0,q:"効果の主なPK/PD指標がAUC/MICである抗菌薬はどれか。",o:["レボフロキサシン","バンコマイシン","セフタジジム","メロペネム","アンピシリン"],a:[0,1],e:"キノロン系とバンコマイシンはAUC/MICが主な指標。セフタジジム・メロペネム・アンピシリンはβ-ラクタム系で、%T>MICが指標となる時間依存性薬。"},
-{c:0,q:"メロペネムの%T>MICを高める投与法として適切なものはどれか。",o:["1日量を変えずに投与回数を増やす","1回あたりの点滴時間を延長する","1日量を1回にまとめて投与する","点滴時間を短縮する","投与間隔を延ばす"],a:[0,1],e:"時間依存性の薬剤は、分割回数を増やす、または延長投与・持続投与でMICを超える時間を長くする。1日1回にまとめる方法は濃度依存性の薬剤（アミノグリコシド系）の考え方。"},
-{c:0,q:"重症患者における抗菌薬の体内動態について正しいものはどれか。",o:["敗血症では水溶性抗菌薬の分布容積が増大しやすい","過大腎クリアランス（ARC）では腎排泄型薬剤の血中濃度が低下しやすい","低アルブミン血症では高タンパク結合薬の遊離型分率が減少する","腹水貯留があると水溶性薬の分布容積は減少する","脂溶性抗菌薬の分布容積は浮腫で大きく増加する"],a:[0,1],e:"毛細血管透過性の亢進や大量輸液で、β-ラクタム系やアミノグリコシド系など水溶性薬のVdが増える。ARCでは腎クリアランスが亢進し、通常量では不足しやすい。低アルブミン血症では遊離型が増え、クリアランスも増える。"},
-{c:0,q:"特定薬剤治療管理料の対象となるTDM対象薬はどれか。",o:["バンコマイシン","ボリコナゾール","セファゾリン","アジスロマイシン","メロペネム"],a:[0,1],e:"抗菌薬・抗真菌薬では、グリコペプチド系（バンコマイシン、テイコプラニン）、アミノグリコシド系、アルベカシン、ボリコナゾールなどがTDMの対象。"},
-{c:0,q:"経口投与時のバイオアベイラビリティがほぼ100%に近い薬剤はどれか。",o:["レボフロキサシン","リネゾリド","セフジトレン ピボキシル","バンコマイシン（経口）","セフカペン ピボキシル"],a:[0,1],e:"キノロン系、リネゾリド、メトロニダゾール、ST合剤などは経口吸収が良好で、静注からの切り替えに使いやすい。第3世代経口セフェムはバイオアベイラビリティが低い。経口バンコマイシンはほとんど吸収されない。"},
-{c:0,q:"体重60 kgの患者にゲンタマイシン5 mg/kgを1日1回投与する。1回投与量として正しいものはどれか。1つ選べ。",o:["150 mg","240 mg","300 mg","360 mg","500 mg"],a:[2],e:"5 mg/kg × 60 kg = 300 mg。肥満患者では実体重ではなく補正体重を用いることがある。投与後はピーク値とトラフ値で評価する。"},
-// 耐性菌
-{c:1,q:"MRSAの耐性機序について正しいものはどれか。",o:["mecA遺伝子が親和性の低いPBP2′（PBP2a）を産生する","セファゾリンは無効である","β-ラクタマーゼ阻害薬を併用すれば感受性に戻る","外膜の透過性低下が主な耐性機序である","バンコマイシン耐性を伴うことが多い"],a:[0,1],e:"MRSAは低親和性のPBP2′によってβ-ラクタム系薬全般に耐性を示し、β-ラクタマーゼ阻害薬でも回復しない。外膜はグラム陰性菌の構造。バンコマイシン耐性株（VRSA）はまれ。"},
-{c:1,q:"Acinetobacter baumanniiについて正しいものはどれか。",o:["乾燥した環境表面でも長期間生存する","スルバクタムが単独で抗菌活性を示す","腸内細菌目に属する","芽胞を形成する","グラム陽性球菌である"],a:[0,1],e:"ブドウ糖非発酵グラム陰性桿菌で、環境表面で長く生存し、院内伝播の原因となる。スルバクタムはβ-ラクタマーゼ阻害作用に加え、本菌への抗菌活性をもつ。カルバペネム耐性株（CRAB）が問題となっている。"},
-{c:1,q:"Stenotrophomonas maltophiliaについて正しいものはどれか。",o:["カルバペネム系薬に自然耐性を示す","ST合剤が第一選択となる","腸内細菌目に属する","アミノグリコシド系薬が第一選択となる","カルバペネム系薬の使用で検出頻度が低下する"],a:[0,1],e:"染色体性のメタロβ-ラクタマーゼ（L1）を持ち、カルバペネム系に自然耐性。カルバペネム使用後に選択されやすい。治療はST合剤が中心で、ミノサイクリンやレボフロキサシンも選択肢。"},
-{c:1,q:"腸球菌について正しいものはどれか。",o:["E. faecalisはアンピシリン感受性株が多い","E. faeciumはアンピシリン耐性株が多い","セフェム系薬が有効である","グラム陰性球菌である","VREはE. faecalisに多い"],a:[0,1],e:"腸球菌はセフェム系に自然耐性。E. faecalisはABPCが第一選択になることが多い。E. faeciumはABPC耐性が多く、バンコマイシン耐性（VRE）の多くもE. faecium。"},
-// 呼吸器・尿路
-{c:2,q:"肺炎球菌肺炎について正しいものはどれか。",o:["尿中抗原は治療後もしばらく陽性が続くことがある","ペニシリン感受性であればペニシリン系で治療できる","細胞内寄生菌である","グラム陰性双球菌である","莢膜をもたない"],a:[0,1],e:"肺炎球菌はグラム陽性双球菌で、莢膜が病原性に関わる（ワクチンの標的）。尿中抗原は数週間陽性が続くことがあり、再感染の判断には使いにくい。"},
-{c:2,q:"人工呼吸器関連肺炎（VAP）について正しいものはどれか。",o:["緑膿菌などの耐性グラム陰性桿菌を想定する","予防として頭部挙上（30〜45度）が推奨される","喀痰から検出されたカンジダは原則として治療対象である","治療期間は原則21日以上である","気管挿管後48時間以内の発症を指す"],a:[0,1],e:"VAPは挿管後48時間以降に発症した肺炎。喀痰のカンジダは多くが定着。治療期間は多くの場合7日間程度で十分とされる。"},
-{c:2,q:"急性腎盂腎炎について正しいものはどれか。",o:["抗菌薬開始前に尿培養を採取する","尿路の閉塞を伴う場合はドレナージを考慮する","ST合剤は使用できない","ホスホマイシン経口が第一選択である","治療期間は2日間で十分である"],a:[0,1],e:"閉塞性腎盂腎炎は緊急のドレナージが必要。感受性があればST合剤やキノロン系も使用でき、治療期間は薬剤により7〜14日程度。"},
-{c:2,q:"百日咳について正しいものはどれか。",o:["マクロライド系薬が第一選択である","感染症法の5類全数把握疾患である","β-ラクタム系薬が第一選択である","空気感染で伝播する","ワクチン接種歴があれば感染しない"],a:[0,1],e:"2018年から5類全数把握疾患。飛沫感染。ワクチン効果は年月とともに減弱し、成人の感染源となる。国内でもマクロライド耐性株の増加が報告されており、ST合剤が代替薬となる。"},
-// 中枢・血流・敗血症
-{c:3,q:"Sepsis-3に基づく定義について正しいものはどれか。",o:["敗血症は感染症によって重篤な臓器障害が引き起こされる状態である","敗血症性ショックでは十分な輸液後も平均血圧65 mmHg以上の維持に血管収縮薬を要し、乳酸値が2 mmol/Lを超える","SIRS基準を満たせば敗血症と定義する","qSOFAは敗血症の診断基準である","乳酸値は予後と関係しない"],a:[0,1],e:"Sepsis-3では臓器障害をSOFAスコア2点以上の上昇で評価する。qSOFAはスクリーニングに用いるもので、診断基準ではない。"},
-{c:3,q:"血液培養の解釈について正しいものはどれか。",o:["2セット中1セットのみからCNSが検出された場合はコンタミネーションを考える","黄色ブドウ球菌は1セットのみの検出でも起因菌として扱う","血液培養は1セットのみの採取が推奨される","血液培養は解熱してから採取する","Corynebacteriumは1セット陽性でも必ず起因菌である"],a:[0,1],e:"CNS、Corynebacterium、Bacillus、Cutibacteriumなど皮膚常在菌は、1セットのみの陽性ならコンタミネーションの可能性が高い。S. aureus、腸内細菌目、カンジダなどは1セットでも起因菌と考える。"},
-{c:3,q:"カテーテル関連血流感染症（CRBSI）について正しいものはどれか。",o:["S. aureusやカンジダが検出された場合はカテーテルを抜去する","血液培養はカテーテルと末梢静脈から採取する","CNSが1セット陽性なら全例が真の起因菌である","全例で抗菌薬ロック療法が第一選択である","血液培養はカテーテルからのみ採取すればよい"],a:[0,1],e:"カテーテル血と末梢血の陽性化までの時間差（DTP）が診断に役立つ。S. aureus、カンジダ、緑膿菌などでは原則として抜去する。"},
-// 皮膚・骨・腹腔
-{c:4,q:"蜂窩織炎について正しいものはどれか。",o:["主な原因菌は溶連菌と黄色ブドウ球菌である","セファゾリンやセファレキシンが選択肢となる","主な原因菌はグラム陰性桿菌である","キノロン系薬が第一選択である","両側下腿の発赤は蜂窩織炎として典型的である"],a:[0,1],e:"非化膿性蜂窩織炎では溶連菌が主体。両側性の下腿発赤はうっ滞性皮膚炎などとの鑑別が必要。"},
-{c:4,q:"糖尿病足感染症について正しいものはどれか。",o:["骨まで達するプローブテスト（probe-to-bone）が骨髄炎の評価に有用である","培養は深部組織や骨から採取することが望ましい","表面スワブの培養結果が最も信頼できる","全例で抗MRSA薬と抗緑膿菌薬の併用が必要である","血糖管理は治療成績に影響しない"],a:[0,1],e:"表面スワブは定着菌を拾いやすい。軽症例は溶連菌・黄色ブドウ球菌を標的とし、重症度や耐性菌リスクで広域化を判断する。"},
-{c:4,q:"急性胆管炎について正しいものはどれか。",o:["胆道ドレナージが治療の基本である","原因菌は大腸菌やKlebsiellaなど腸内細菌目が多い","原因菌は主に黄色ブドウ球菌である","抗菌薬のみで全例治癒する","腸球菌が関与することはない"],a:[0,1],e:"Tokyo Guidelinesでは重症度に応じた早期ドレナージと抗菌薬治療を行う。腸球菌や嫌気性菌が関与することもある。"},
-{c:4,q:"疥癬について正しいものはどれか。",o:["角化型疥癬は感染力が強く、個室管理が推奨される","イベルメクチンは体重あたりで投与量を決める","原因は細菌である","抗菌薬で治療する","角化型疥癬は通常疥癬より感染力が弱い"],a:[0,1],e:"ヒゼンダニ（ダニ）による感染症。治療はイベルメクチン内服（約200 μg/kg、空腹時）やフェノトリン外用。角化型疥癬はダニ数が非常に多く、接触予防策を徹底する。"},
-// 真菌・ウイルス・結核
-{c:5,q:"クリプトコックス髄膜炎について正しいものはどれか。",o:["導入療法はリポソーマルアムホテリシンBとフルシトシンの併用が基本である","髄液や血清のクリプトコックス抗原検査が診断に有用である","エキノキャンディン系薬が有効である","頭蓋内圧が亢進していても腰椎穿刺は禁忌である","ヒト-ヒト感染が主な感染経路である"],a:[0,1],e:"クリプトコックスはエキノキャンディン系に自然耐性。頭蓋内圧亢進には反復腰椎穿刺による排液を行う。導入後はフルコナゾールで地固め・維持療法。"},
-{c:5,q:"サイトメガロウイルス（CMV）感染症の治療薬について正しいものはどれか。",o:["ガンシクロビルは骨髄抑制に注意する","バルガンシクロビルはガンシクロビルのプロドラッグである","アシクロビルが第一選択である","ガンシクロビルは腎機能による用量調節が不要である","ホスカルネットは腎障害を起こさない"],a:[0,1],e:"ガンシクロビル・バルガンシクロビルは腎排泄型で腎機能により調節する。ホスカルネットは腎障害や電解質異常（低Ca・低Mgなど）に注意する。"},
-{c:5,q:"COVID-19の抗ウイルス薬について正しいものはどれか。",o:["ニルマトレルビル/リトナビルはCYP3A阻害による相互作用が多い","レムデシビルは点滴静注製剤である","モルヌピラビルは妊婦に推奨される","エンシトレルビルには併用禁忌薬がない","抗ウイルス薬は発症7日以降の開始が最も効果的である"],a:[0,1],e:"リトナビル、エンシトレルビルはいずれもCYP3Aを強く阻害し、併用禁忌・注意薬が多い。モルヌピラビルは催奇形性の懸念から妊婦には禁忌。抗ウイルス薬は発症早期の開始が基本。"},
-{c:5,q:"B型肝炎ウイルス（HBV）の再活性化対策について正しいものはどれか。",o:["免疫抑制療法・化学療法の前にHBs抗原を測定する","HBs抗原陰性でもHBc抗体またはHBs抗体陽性ならHBV-DNAをモニタリングする","HBs抗原陰性なら再活性化のリスクはない","リツキシマブ使用時は再活性化のリスクが低い","再活性化が起きても劇症化することはない"],a:[0,1],e:"HBs抗原陽性者には核酸アナログの予防投与を行う。既往感染者（HBc抗体・HBs抗体陽性）でもde novo肝炎を起こすことがあり、特にリツキシマブなどでリスクが高い。劇症化すると致死率が高い。"},
-{c:5,q:"白癬の治療について正しいものはどれか。",o:["テルビナフィン内服中は肝機能を定期的に確認する","爪白癬にはエフィナコナゾール外用液が用いられる","足白癬の第一選択はフルコナゾール静注である","白癬菌は酵母様真菌である","KOH直接鏡検は診断に役立たない"],a:[0,1],e:"白癬菌は皮膚糸状菌。診断はKOH直接鏡検が基本。爪白癬では内服（テルビナフィン、ホスラブコナゾール）や外用（エフィナコナゾール、ルリコナゾール）を用いる。"},
-{c:5,q:"潜在性結核感染症（LTBI）について正しいものはどれか。",o:["IGRAはBCG接種の影響を受けにくい","治療はイソニアジド6〜9か月が標準的である","ツベルクリン反応はBCG接種の影響を受けない","潜在性結核感染者は周囲に感染させる","生物学的製剤の開始後にスクリーニングすればよい"],a:[0,1],e:"LTBIは発病しておらず、他者への感染性はない。生物学的製剤などの免疫抑制療法の前にIGRAでスクリーニングする。リファンピシン4か月の治療もある。"},
-// 性感染症
-{c:6,q:"性器クラミジア感染症について正しいものはどれか。",o:["アジスロマイシン単回投与またはドキシサイクリン7日間が治療選択肢である","パートナーの検査・治療を行う","β-ラクタム系薬が第一選択である","女性は症状が強く出ることが多い","一度治療すれば再感染しない"],a:[0,1],e:"クラミジアは細胞内寄生菌でβ-ラクタム系は使わない。女性は無症状が多く、骨盤内炎症性疾患や不妊の原因となる。淋菌との重複感染に注意する。"},
-{c:6,q:"性器ヘルペスについて正しいものはどれか。",o:["頻回に再発する場合はバラシクロビルによる再発抑制療法がある","初発は再発より症状が重いことが多い","抗菌薬で治療する","一度治療すれば潜伏感染は消失する","症状がないときはウイルスを排出しない"],a:[0,1],e:"HSVは神経節に潜伏感染し、治療で排除はできない。無症候時にもウイルスを排出（無症候性排泄）することがあり、感染源となる。"},
-{c:6,q:"梅毒について正しいものはどれか。",o:["感染症法の5類全数把握疾患である","妊娠中の梅毒は先天梅毒の原因となる","ペニシリンアレルギーの場合に代替薬はない","第2期では皮疹はみられない","ベンザチンペニシリンGは国内で使用できない"],a:[0,1],e:"第2期では梅毒性バラ疹などがみられる。ペニシリンアレルギーではドキシサイクリンやミノサイクリンが代替薬。国内でも2021年からベンザチンペニシリンG筋注が使用可能になった。"},
-{c:6,q:"腟トリコモナス症について正しいものはどれか。",o:["メトロニダゾールが治療薬である","パートナーの同時治療が必要である","原因微生物は細菌である","男性は症状が強く出ることが多い","治療中の飲酒は問題ない"],a:[0,1],e:"原虫による感染症。男性は無症状のことが多く、ピンポン感染を防ぐためパートナーも同時に治療する。メトロニダゾールはジスルフィラム様作用があるため飲酒を避ける。"},
-// 相互作用・副作用・特殊集団
-{c:7,q:"QT延長に特に注意が必要な薬剤はどれか。",o:["クラリスロマイシン","レボフロキサシン","アモキシシリン","セファゾリン","ゲンタマイシン"],a:[0,1],e:"マクロライド系、キノロン系、アゾール系抗真菌薬などはQT延長を起こしうる。低K血症・低Mg血症や他のQT延長薬との併用でリスクが高まる。"},
-{c:7,q:"ワルファリンの作用を増強する（INRを上昇させる）抗微生物薬はどれか。",o:["ST合剤","フルコナゾール","リファンピシン","バンコマイシン（点滴静注）","アミカシン"],a:[0,1],e:"ST合剤とフルコナゾールはCYP2C9阻害などでワルファリンの作用を増強する。リファンピシンはCYP誘導により作用を減弱させる。"},
-{c:7,q:"ピボキシル基をもつ抗菌薬について正しいものはどれか。",o:["小児で低カルニチン血症による低血糖を起こすことがある","セフジトレン ピボキシルはピボキシル基を含む","低カルニチン血症では高血糖を起こす","成人では注意する必要がない","ピボキシル基は抗菌活性を担う部分である"],a:[0,1],e:"ピボキシル基は吸収を高めるための構造で、代謝されてピバリン酸となりカルニチンと結合して排泄される。小児での長期・反復投与で低カルニチン血症・低血糖が報告されている。成人でも注意が必要。"},
-{c:7,q:"β-ラクタム系薬のアレルギーについて正しいものはどれか。",o:["セフェム系との交差反応は側鎖の類似性が関係する","アズトレオナムとセフタジジムは同一の側鎖をもつ","ペニシリンアレルギーではカルバペネム系は全例禁忌である","ペニシリンアレルギーの申告者のほとんどは真のIgE介在性アレルギーである","ペニシリンアレルギーではセフェム系はすべて禁忌である"],a:[0,1],e:"ペニシリンアレルギーの申告者の多くは真のアレルギーではない。カルバペネム系との交差反応はまれ。アズトレオナムは他のβ-ラクタムとの交差反応が少ないが、セフタジジムとは側鎖が共通。"},
-{c:7,q:"小児への抗菌薬使用について正しいものはどれか。",o:["キノロン系ではトスフロキサシンに小児用製剤がある","テトラサイクリン系は8歳未満では原則として避ける","セフトリアキソンは高ビリルビン血症の新生児にも安全に使える","小児の投与量は体重に関係なく成人量の半量とする","アミノグリコシド系は小児ではTDMが不要である"],a:[0,1],e:"小児の投与量は原則として体重あたりで計算する。セフトリアキソンはビリルビンの置換作用があり、高ビリルビン血症の新生児には禁忌。"},
-// 適正使用・感染対策
-{c:8,q:"手術部位感染（SSI）予防の抗菌薬投与について正しいものはどれか。",o:["執刀開始前60分以内に投与を開始する","長時間手術ではセファゾリンを術中に再投与する","術後1週間は継続投与する","皮膚切開後に初回投与する","全例でカルバペネム系を用いる"],a:[0,1],e:"セファゾリンは約3〜4時間ごとに術中再投与する。バンコマイシンやキノロン系は執刀120分前からの投与開始が目安。術後の投与は多くの手術で24時間以内（心臓手術は48時間以内）とされる。"},
-{c:8,q:"de-escalationについて正しいものはどれか。",o:["培養・感受性結果に基づいて狭域の抗菌薬に変更する","不要になった併用薬を中止する","より広域の抗菌薬に変更することを指す","培養検体の提出は不要である","臨床的改善の有無にかかわらず一律に行う"],a:[0,1],e:"de-escalationは経験的治療を開始した後、原因菌と臨床経過をもとに狭域化・中止を行うこと。治療前に適切な培養を採取していることが前提となる。"},
-{c:8,q:"抗菌薬適正使用支援（AS）で抗菌薬使用量の評価に用いられる指標はどれか。",o:["DOT（days of therapy）","AUD（antimicrobial use density）","MASCCスコア","qSOFA","Child-Pughスコア"],a:[0,1],e:"AUDはDDD（規定1日投与量）をもとにした使用密度、DOTは投与日数をもとにした指標。DOTは小児や腎機能低下例の用量の影響を受けにくい。"},
-{c:8,q:"WHOが示す手指衛生の5つのタイミングに含まれるものはどれか。",o:["患者に触れる前","清潔・無菌操作の前","病棟に入る前","休憩から戻ったとき","電話を使用した後"],a:[0,1],e:"5つのタイミングは、患者に触れる前、清潔・無菌操作の前、体液に曝露された可能性のある後、患者に触れた後、患者周辺の物品に触れた後。"},
-{c:8,q:"高水準消毒薬に分類されるものはどれか。",o:["グルタラール","フタラール","消毒用エタノール","ベンザルコニウム塩化物","クロルヘキシジングルコン酸塩"],a:[0,1],e:"高水準：グルタラール、フタラール、過酢酸。中水準：次亜塩素酸ナトリウム、消毒用エタノール、ポビドンヨード。低水準：第四級アンモニウム塩（ベンザルコニウム）、クロルヘキシジン、両性界面活性剤。"},
-{c:8,q:"HBs抗原陽性血液による針刺し事故の対応について正しいものはどれか。",o:["HBs抗体陰性の受傷者にはHBIGとHBワクチンを投与する","HBIGはできるだけ早く（24時間以内を目安に）投与する","HBワクチン接種でHBs抗体陽性が確認されていても全例HBIGを投与する","HCVには曝露後に用いる有効なワクチンがある","HIV曝露後予防は1週間以内に開始すれば十分である"],a:[0,1],e:"HBs抗体陽性（10 mIU/mL以上）が確認されていれば追加対応は不要なことが多い。HCVにはワクチンも確立した曝露後予防もない。HIVの曝露後予防は可能な限り早く（2時間以内が目安）開始する。"},
-{c:8,q:"接触予防策について正しいものはどれか。",o:["患者ごとに手袋・ガウンを交換する","聴診器などの器具は患者専用にする","N95マスクの着用が必須である","陰圧個室への収容が必須である","手袋を着用すれば手指衛生は不要である"],a:[0,1],e:"MRSA、CDI、多剤耐性菌、疥癬などで実施する。手袋を外した後も手指衛生が必要。N95マスクや陰圧個室は空気予防策。"},
-{c:8,q:"水痘の院内曝露後の対応について正しいものはどれか。",o:["免疫のない曝露者には72時間以内の水痘ワクチン接種が発症予防に有効である","免疫のない曝露職員は潜伏期間中の就業制限を行う","水痘は接触感染のみで伝播する","帯状疱疹の患者からは水痘は感染しない","潜伏期間は1〜2日である"],a:[0,1],e:"水痘は空気感染・接触感染で伝播し、潜伏期間は約2週間（10〜21日）。帯状疱疹の水疱からも感染する。ワクチン接種ができない免疫不全者などには、曝露後に抗ウイルス薬の予防投与を検討する。"},
-{c:8,q:"カテーテル関連尿路感染症（CAUTI）の予防策として正しいものはどれか。",o:["不要になった尿道カテーテルを早期に抜去する","閉鎖式導尿システムを維持する","定期的に膀胱洗浄を行う","カテーテル留置中は予防的に抗菌薬を投与する","蓄尿バッグを膀胱より高い位置に置く"],a:[0,1],e:"最も有効な対策は留置の適応を見直し、早期に抜去すること。蓄尿バッグは膀胱より低く、床に付かない位置に置く。定期的な膀胱洗浄や予防的抗菌薬は推奨されない。"},
-// ===== スペクトル基礎 =====
-{c:9,q:"緑膿菌に有効な抗菌薬はどれか。1つ選べ。",o:["セフェピム","セフトリアキソン","セファゾリン","スルバクタム/アンピシリン","セフメタゾール"],a:[0],e:"抗緑膿菌活性をもつβ-ラクタムは、TAZ/PIPC、セフタジジム、セフェピム、カルバペネム（エルタペネムを除く）、アズトレオナム。「3世代のCTRXは緑膿菌に効かない、CAZは効く」がよく問われる。"},
-{c:9,q:"緑膿菌に無効な抗菌薬はどれか。1つ選べ。",o:["セフトリアキソン","タゾバクタム/ピペラシリン","セフタジジム","メロペネム","レボフロキサシン"],a:[0],e:"セフトリアキソンは肺炎球菌や腸内細菌に強いが、緑膿菌には効かない。同じ第3世代でもセフタジジムは緑膿菌に有効。"},
-{c:9,q:"MRSAに有効な抗菌薬はどれか。1つ選べ。",o:["バンコマイシン","セファゾリン","メロペネム","タゾバクタム/ピペラシリン","セフトリアキソン"],a:[0],e:"MRSAはβ-ラクタム系にほぼすべて耐性（国内で使える抗MRSA活性のあるβ-ラクタムはない）。抗MRSA薬はバンコマイシン、テイコプラニン、ダプトマイシン、リネゾリド、テジゾリド、アルベカシン。"},
-{c:9,q:"Bacteroides fragilis（横隔膜より下の嫌気性菌）に有効なものはどれか。",o:["メトロニダゾール","メロペネム","セフトリアキソン","セファゾリン","レボフロキサシン"],a:[0,1],e:"B. fragilisをカバーするのは、メトロニダゾール、カルバペネム、β-ラクタマーゼ阻害薬配合ペニシリン（SBT/ABPC、TAZ/PIPC）、セファマイシン（CMZ）。CTRXやCEZは無効。"},
-{c:9,q:"腸球菌（E. faecalis）に無効な抗菌薬はどれか。1つ選べ。",o:["セフトリアキソン","アンピシリン","バンコマイシン","リネゾリド","タゾバクタム/ピペラシリン"],a:[0],e:"腸球菌はセフェム系に自然耐性。「腸球菌にセフェムは効かない」は必須知識。E. faecalisにはアンピシリンが第一選択。"},
-{c:9,q:"非定型病原体（マイコプラズマ・レジオネラ）に有効なものはどれか。",o:["アジスロマイシン","レボフロキサシン","セフトリアキソン","スルバクタム/アンピシリン","メロペネム"],a:[0,1],e:"非定型病原体は細胞壁がない、または細胞内寄生のためβ-ラクタム系は無効。マクロライド系、テトラサイクリン系、キノロン系を使う。"},
-{c:9,q:"ESBL産生大腸菌に有効なものはどれか。",o:["メロペネム","セフメタゾール","セフトリアキソン","セファゾリン","アンピシリン"],a:[0,1],e:"ESBLはペニシリン系、第1〜4世代セフェムを分解する。セファマイシン系（CMZ）とカルバペネム系は分解されにくい。"},
-{c:9,q:"セファゾリンが主にカバーする菌はどれか。",o:["MSSA","溶連菌","緑膿菌","腸球菌","Bacteroides fragilis"],a:[0,1],e:"第1世代セフェムはグラム陽性球菌（MSSA、レンサ球菌）が得意。グラム陰性菌は大腸菌・Klebsiella・Proteus mirabilis（覚え方：PEK）の一部まで。"},
-{c:9,q:"セフトリアキソンが主にカバーする菌はどれか。",o:["肺炎球菌","大腸菌","緑膿菌","腸球菌","MRSA"],a:[0,1],e:"第3世代セフェムは肺炎球菌などのレンサ球菌と、腸内細菌目のグラム陰性桿菌に強い。緑膿菌・腸球菌・MRSA・嫌気性菌（B. fragilis）は苦手。"},
-{c:9,q:"スルバクタム/アンピシリンはカバーするが、セフトリアキソンはカバーしないものはどれか。",o:["嫌気性菌（B. fragilis）","腸球菌（E. faecalis）","緑膿菌","MRSA","マイコプラズマ"],a:[0,1],e:"SBT/ABPCは「ペニシリンなので腸球菌に効く」「阻害薬配合で嫌気性菌に効く」。誤嚥性肺炎や腹腔内感染でよく使われる理由。緑膿菌、MRSA、非定型はどちらも無効。"},
-{c:9,q:"メトロニダゾールが有効なものはどれか。1つ選べ。",o:["Clostridioides difficile","MRSA","緑膿菌","大腸菌","肺炎球菌"],a:[0],e:"メトロニダゾールは嫌気性菌（B. fragilis、C. difficileなど）と原虫（赤痢アメーバ、トリコモナス）専用。好気性菌には効かないため、腹腔内感染では他剤と併用する。"},
-{c:9,q:"アズトレオナムが有効なものはどれか。1つ選べ。",o:["緑膿菌","MSSA","肺炎球菌","腸球菌","Bacteroides fragilis"],a:[0],e:"アズトレオナムはグラム陰性菌（緑膿菌を含む）専用のモノバクタム。グラム陽性菌と嫌気性菌には効かない。β-ラクタムアレルギー時の選択肢になる。"},
-{c:9,q:"グラム陰性菌に無効で、グラム陽性菌専用の抗菌薬はどれか。1つ選べ。",o:["バンコマイシン","メロペネム","レボフロキサシン","ST合剤","ミノサイクリン"],a:[0],e:"グリコペプチド系（バンコマイシン、テイコプラニン）、ダプトマイシン、リネゾリドはグラム陽性菌専用。大きな分子は陰性菌の外膜を通過できない。"},
-{c:9,q:"セフメタゾールがカバーしないものはどれか。1つ選べ。",o:["緑膿菌","大腸菌","ESBL産生大腸菌","Bacteroides fragilis","Klebsiella pneumoniae"],a:[0],e:"セフメタゾールは「腸内細菌（ESBL含む）＋嫌気性菌」。緑膿菌と腸球菌はカバーしない。市中の腹腔内感染やESBL産生菌の尿路感染で使われる。"},
-{c:9,q:"タゾバクタム/ピペラシリンがカバーしないものはどれか。1つ選べ。",o:["MRSA","緑膿菌","Bacteroides fragilis","E. faecalis","大腸菌"],a:[0],e:"TAZ/PIPCは緑膿菌・嫌気性菌・腸球菌（E. faecalis）まで含む広域薬。MRSA、非定型病原体はカバーしない。"},
-{c:9,q:"メロペネムでもカバーできないものはどれか。",o:["MRSA","Stenotrophomonas maltophilia","緑膿菌","Bacteroides fragilis","ESBL産生大腸菌"],a:[0,1],e:"カルバペネムが効かない代表は、MRSA、E. faecium、S. maltophilia、非定型病原体、C. difficile、カルバペネマーゼ産生菌。「最広域＝なんでも効く」ではない。"},
-{c:9,q:"クリンダマイシンが有効なものはどれか。",o:["MSSA","溶連菌","大腸菌","緑膿菌","腸球菌"],a:[0,1],e:"クリンダマイシンはグラム陽性球菌と口腔内嫌気性菌が中心。グラム陰性桿菌には効かない。B. fragilisは耐性が多い。毒素産生抑制目的でA群溶連菌の重症感染に併用する。"},
-{c:9,q:"ST合剤が治療の第一選択となるものはどれか。",o:["ニューモシスチス","Stenotrophomonas maltophilia","緑膿菌","Bacteroides fragilis","腸球菌"],a:[0,1],e:"ST合剤はPCP、S. maltophilia、ノカルジアの第一選択。MSSA・一部のMRSAや大腸菌にも使える。緑膿菌と嫌気性菌には無効。"},
-{c:9,q:"セファゾリンが効くことが多いグラム陰性桿菌はどれか。1つ選べ。",o:["大腸菌","緑膿菌","Enterobacter cloacae","Serratia marcescens","Acinetobacter baumannii"],a:[0],e:"第1世代セフェムが効くグラム陰性菌はPEK（Proteus mirabilis、E. coli、Klebsiella）。EnterobacterやSerratiaは染色体性AmpCを持つため効かない。"},
-{c:9,q:"Enterobacter属など染色体性AmpC産生菌の重症感染で、第3世代セフェムの代わりに選択されるものはどれか。1つ選べ。",o:["セフェピム","セフトリアキソン","セファゾリン","アンピシリン","スルバクタム/アンピシリン"],a:[0],e:"AmpC産生菌（SPACE：Serratia、Pseudomonas、Acinetobacter、Citrobacter、Enterobacter）は第3世代セフェム治療中に耐性化しやすい。セフェピムはAmpCに比較的安定。重症例ではカルバペネムも選択肢。"},
-{c:9,q:"セフェム系の世代による違いとして正しいものはどれか。1つ選べ。",o:["世代が進むとグラム陰性菌への活性が強くなり、グラム陽性球菌への活性は弱まる傾向がある","世代が進むほど腸球菌への活性が強くなる","第1世代は緑膿菌に有効である","第3世代はすべて緑膿菌に有効である","第4世代はMRSAに有効である"],a:[0],e:"大まかに、第1世代はグラム陽性球菌、第3世代はグラム陰性菌と肺炎球菌、第4世代（CFPM）は両方に加えて緑膿菌。全世代で腸球菌とMRSAは無効。第3世代ではセフタジジムのみ緑膿菌に強い。"},
-{c:9,q:"レボフロキサシンがカバーするものはどれか。",o:["肺炎球菌","レジオネラ","MRSA","Bacteroides fragilis","Clostridioides difficile"],a:[0,1],e:"レスピラトリーキノロンは肺炎球菌と非定型病原体を同時にカバーし、緑膿菌にも有効。ただし結核の診断を遅らせる懸念や耐性化から、安易な使用は避けて温存する。"},
-// ===== 感染症別の第一選択 =====
-{c:10,q:"市中肺炎で入院。耐性菌リスクはない。肺炎球菌・インフルエンザ菌を想定した標準的な選択はどれか。1つ選べ。",o:["セフトリアキソン","バンコマイシン","メトロニダゾール","アズトレオナム","メロペネム"],a:[0],e:"入院の市中肺炎はセフトリアキソンまたはSBT/ABPCが基本。非定型病原体を疑えばマクロライド系（またはテトラサイクリン系）を併用する。"},
-{c:10,q:"市中肺炎でβ-ラクタム系に併用し、非定型病原体をカバーする目的で使うのはどれか。1つ選べ。",o:["アジスロマイシン","メトロニダゾール","バンコマイシン","セファゾリン","ゲンタマイシン"],a:[0],e:"β-ラクタム＋マクロライドで、定型菌と非定型病原体を同時にカバーする。ドキシサイクリン・ミノサイクリンも代替となる。"},
-{c:10,q:"誤嚥性肺炎（耐性菌リスクなし）で選択されることが多いのはどれか。1つ選べ。",o:["スルバクタム/アンピシリン","バンコマイシン","セフタジジム","アズトレオナム","リネゾリド"],a:[0],e:"口腔レンサ球菌と口腔内嫌気性菌をカバーするSBT/ABPCが代表的。セフトリアキソンなども使われる。"},
-{c:10,q:"院内肺炎で緑膿菌などの耐性菌リスクがある。経験的治療として適切なのはどれか。1つ選べ。",o:["タゾバクタム/ピペラシリン","セファゾリン","アモキシシリン","アジスロマイシン","クリンダマイシン"],a:[0],e:"抗緑膿菌活性のあるβ-ラクタム（TAZ/PIPC、CFPM、MEPMなど）が基本。MRSAリスクがあればバンコマイシンなどを追加し、培養結果で狭域化する。"},
-{c:10,q:"外来の肺炎球菌肺炎（ペニシリン感受性）で選択される経口薬はどれか。1つ選べ。",o:["アモキシシリン（高用量）","メトロニダゾール","バンコマイシン（経口）","ホスホマイシン","セファレキシン"],a:[0],e:"外来の市中肺炎（細菌性）はアモキシシリン高用量（±クラブラン酸）が基本。国内の肺炎球菌はマクロライド耐性が多い。"},
-{c:10,q:"閉経前女性の単純性膀胱炎で最も多い原因菌はどれか。1つ選べ。",o:["大腸菌","緑膿菌","腸球菌","黄色ブドウ球菌","Bacteroides fragilis"],a:[0],e:"単純性尿路感染症の原因菌は大腸菌が大半。若年女性ではStaphylococcus saprophyticusもみられる。複雑性では腸球菌や緑膿菌も増える。"},
-{c:10,q:"単純性膀胱炎の経口治療薬として選択肢となるものはどれか。1つ選べ。",o:["セファレキシン","メトロニダゾール","アジスロマイシン","バンコマイシン（経口）","クリンダマイシン"],a:[0],e:"第1世代セフェム（セファレキシン）、ST合剤などが選択肢。キノロン系は耐性大腸菌が多く、温存が勧められる。"},
-{c:10,q:"急性腎盂腎炎で入院。ESBLリスクはない。経験的治療として標準的なものはどれか。1つ選べ。",o:["セフトリアキソン","メトロニダゾール","バンコマイシン","クリンダマイシン","アジスロマイシン"],a:[0],e:"腸内細菌目（大腸菌など）を想定し、セフトリアキソンが標準。ESBL産生菌のリスクや重症度に応じてCMZやカルバペネムを考慮する。"},
-{c:10,q:"ESBL産生大腸菌による腎盂腎炎（軽〜中等症、全身状態安定）で選択肢となるものはどれか。1つ選べ。",o:["セフメタゾール","セフトリアキソン","セファゾリン","アンピシリン","アジスロマイシン"],a:[0],e:"ESBL産生菌にはカルバペネムが確実だが、軽〜中等症ではカルバペネム温存のためセフメタゾールが選択肢となる。"},
-{c:10,q:"尿培養からE. faecalisが検出された尿路感染症。感受性があれば第一選択となるのはどれか。1つ選べ。",o:["アンピシリン","セフトリアキソン","セファゾリン","セフメタゾール","アジスロマイシン"],a:[0],e:"腸球菌はセフェム系に自然耐性。E. faecalisはアンピシリン感受性が多い。"},
-{c:10,q:"蜂窩織炎で入院（MRSAリスクなし）。第一選択となるのはどれか。1つ選べ。",o:["セファゾリン","メロペネム","レボフロキサシン","アズトレオナム","メトロニダゾール"],a:[0],e:"溶連菌と黄色ブドウ球菌（MSSA）を狙ってセファゾリン。経口ならセファレキシン。"},
-{c:10,q:"成人（50歳未満、免疫正常）の細菌性髄膜炎の経験的治療はどれか。1つ選べ。",o:["セフトリアキソン＋バンコマイシン","セファゾリン単剤","アジスロマイシン＋メトロニダゾール","クリンダマイシン単剤","レボフロキサシン単剤"],a:[0],e:"耐性肺炎球菌も想定し、CTRX＋VCMとデキサメタゾンで開始する。50歳以上や免疫不全では、リステリアを想定してアンピシリンを追加する。"},
-{c:10,q:"市中発症の腹腔内感染症（軽〜中等症）で選択肢となるのはどれか。1つ選べ。",o:["セフメタゾール","セファゾリン","アジスロマイシン","バンコマイシン","セフタジジム単剤"],a:[0],e:"腸内細菌目と嫌気性菌（B. fragilis）を同時にカバーする必要がある。CMZ、SBT/ABPC、またはCTRX＋メトロニダゾールなど。感染源のコントロール（ドレナージ・手術）も必須。"},
-{c:10,q:"MSSA菌血症の第一選択はどれか。1つ選べ。",o:["セファゾリン","バンコマイシン","レボフロキサシン","ミノサイクリン","アジスロマイシン"],a:[0],e:"MSSAにはバンコマイシンよりβ-ラクタム（セファゾリンなど）の方が治療成績が良い。感受性判明後は速やかに切り替える。"},
-{c:10,q:"MRSA菌血症で第一選択となるのはどれか。1つ選べ。",o:["バンコマイシン","セファゾリン","メロペネム","タゾバクタム/ピペラシリン","クリンダマイシン"],a:[0],e:"バンコマイシンまたはダプトマイシンが第一選択。リネゾリドは静菌的で、菌血症の第一選択にはならない。"},
-{c:10,q:"Clostridioides difficile感染症（初発・非重症）で用いられるのはどれか。1つ選べ。",o:["バンコマイシン（経口）","バンコマイシン（点滴静注）","セフトリアキソン","レボフロキサシン","クリンダマイシン"],a:[0],e:"経口バンコマイシンまたはフィダキソマイシン（非重症例ではメトロニダゾールも選択肢）。点滴静注のバンコマイシンは腸管内に移行しない。"},
-{c:10,q:"発熱性好中球減少症の初期治療として適切なのはどれか。1つ選べ。",o:["セフェピム","セファゾリン","セフトリアキソン","アジスロマイシン","バンコマイシン単剤"],a:[0],e:"緑膿菌をカバーするβ-ラクタム単剤（CFPM、TAZ/PIPC、MEPMなど）。必要時に抗MRSA薬を追加する。"},
-{c:10,q:"A群溶連菌による咽頭炎の第一選択はどれか。1つ選べ。",o:["アモキシシリン","レボフロキサシン","メトロニダゾール","バンコマイシン","セフタジジム"],a:[0],e:"アモキシシリン10日間が基本。伝染性単核球症ではアモキシシリンで皮疹が出やすいため鑑別に注意する。"},
-{c:10,q:"A群溶連菌による壊死性筋膜炎（菌確定後）の抗菌薬治療はどれか。1つ選べ。",o:["ペニシリンG＋クリンダマイシン","バンコマイシン単剤","アズトレオナム","レボフロキサシン単剤","セフメタゾール"],a:[0],e:"ペニシリンGで殺菌し、クリンダマイシンで毒素産生を抑える。外科的デブリドマンが最も重要。"},
-{c:10,q:"犬咬傷の予防・治療で用いる経口薬として適切なのはどれか。1つ選べ。",o:["アモキシシリン/クラブラン酸","セファレキシン","クリンダマイシン","メトロニダゾール","バンコマイシン（経口）"],a:[0],e:"Pasteurella、口腔内嫌気性菌、ブドウ球菌などをまとめてカバーできる。セファレキシンやクリンダマイシン単剤はPasteurellaに弱い。"},
-{c:10,q:"淋菌感染症の第一選択はどれか。1つ選べ。",o:["セフトリアキソン","レボフロキサシン","セファゾリン","アモキシシリン","メトロニダゾール"],a:[0],e:"国内の淋菌はキノロン耐性が多く、セフトリアキソン1 g単回静注が基本。クラミジアの合併を考慮する。"},
-{c:10,q:"梅毒の第一選択はどれか。1つ選べ。",o:["ペニシリン系（ベンザチンペニシリンG筋注、アモキシシリン内服など）","レボフロキサシン","メトロニダゾール","クリンダマイシン","バンコマイシン"],a:[0],e:"梅毒トレポネーマに対するペニシリン耐性は報告されていない。アレルギー時はドキシサイクリン・ミノサイクリン。"},
-{c:10,q:"成人のマイコプラズマ肺炎でまず選択される抗菌薬はどれか。1つ選べ。",o:["アジスロマイシン","セフトリアキソン","スルバクタム/アンピシリン","メロペネム","バンコマイシン"],a:[0],e:"マクロライド系が第一選択。効果がなければマクロライド耐性を考え、テトラサイクリン系やキノロン系に変更する。"},
-{c:10,q:"レジオネラ肺炎の治療に用いるのはどれか。1つ選べ。",o:["レボフロキサシン","セフトリアキソン","スルバクタム/アンピシリン","セファゾリン","バンコマイシン"],a:[0],e:"細胞内寄生菌でβ-ラクタム系は無効。キノロン系またはマクロライド系（アジスロマイシン）を用いる。"},
-{c:10,q:"カンジダ血症の初期治療（重症・アゾール耐性リスクあり）として推奨されるのはどれか。1つ選べ。",o:["ミカファンギン","バンコマイシン","メトロニダゾール","アシクロビル","ST合剤"],a:[0],e:"エキノキャンディン系が初期治療の第一選択。菌種と感受性が判明し状態が安定すればフルコナゾールへ切り替える。"}
-];
-Q.forEach((q,i)=>q.id=i+1);
-
-const KEY="abx-sukima-v1";
-let store={h:{},d:{}};
-try{const s=localStorage.getItem(KEY);if(s)store=Object.assign({h:{},d:{}},JSON.parse(s));}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(store));}catch(e){}}
-function today(){const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();}
-const $=id=>document.getElementById(id);
-const L="abcde";
-
-function isWeak(id){const h=store.h[id];return h&&h.last===0;}
-function weakList(){return Q.filter(q=>isWeak(q.id));}
-function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
-function weightedPick(pool,n){
-  const items=pool.map(q=>{const h=store.h[q.id];let w=1;if(!h)w=3;else if(h.last===0)w=4;else w=1+(h.t-h.c)/Math.max(h.t,1)*2;return{q,k:Math.pow(Math.random(),1/w)};});
-  return items.sort((a,b)=>b.k-a.k).slice(0,n).map(x=>x.q);
-}
-
-function renderHome(){
-  const vals=Object.values(store.h);
-  const t=vals.reduce((s,h)=>s+h.t,0),c=vals.reduce((s,h)=>s+h.c,0);
-  $("sToday").textContent=store.d[today()]||0;
-  $("sAcc").textContent=t?Math.round(c/t*100)+"%":"–";
-  $("sSeen").textContent=vals.length;$("sTotal").textContent=Q.length;
-  const w=weakList().length;$("weakN").textContent=w?w+"問":"なし";$("goWeak").disabled=!w;
-  $("cats").innerHTML=CATS.map((name,ci)=>{
-    const qs=Q.filter(q=>q.c===ci);let tt=0,cc=0,seen=0;
-    qs.forEach(q=>{const h=store.h[q.id];if(h){tt+=h.t;cc+=h.c;seen++;}});
-    const acc=tt?Math.round(cc/tt*100):null;
-    return `<button class="cat" data-c="${ci}"><span class="nm">${name}</span><span class="ct mono">${acc===null?"未着手":acc+"%"} · ${seen}/${qs.length}</span><span class="bar"><i style="width:${acc||0}%"></i></span></button>`;
-  }).join("");
-  document.querySelectorAll(".cat").forEach(b=>b.onclick=()=>start(shuffle(Q.filter(q=>q.c===+b.dataset.c)).slice(0,10)));
-}
-
-let S=null;
-function show(v){["home","quiz","result","ref"].forEach(x=>$(x).hidden=x!==v);$("dock").hidden=v!=="quiz";window.scrollTo(0,0);}
-function start(list){if(!list.length)return;S={list,i:0,res:[]};show("quiz");renderQ();}
-
-function renderQ(){
-  const q=S.list[S.i];S.sel=new Set();S.done=false;
-  S.order=shuffle(q.o.map((_,k)=>k));
-  $("progTxt").textContent=(S.i+1)+"/"+S.list.length;
-  $("progBar").style.width=(S.i/S.list.length*100)+"%";
-  $("qTag").innerHTML=`<span class="mono">Q.${String(q.id).padStart(3,"0")}</span>${CATS[q.c]}`;
-  $("qText").textContent=q.q;
-  $("qReq").innerHTML=q.a.length>1?`正しいものを<b>${q.a.length}つ</b>選んでください`:`<b>1つ</b>選んでください`;
-  $("opts").innerHTML=S.order.map((k,pos)=>`<button class="opt" data-k="${k}"><span class="lt">${L[pos]}</span><span>${q.o[k]}</span><span class="mk"></span></button>`).join("");
-  document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>toggle(b));
-  $("fb").hidden=true;
-  $("goBtn").textContent="回答する";updateGo();
-}
-function toggle(b){
-  if(S.done)return;const q=S.list[S.i],k=+b.dataset.k;
-  if(S.sel.has(k))S.sel.delete(k);
-  else{if(q.a.length===1)S.sel.clear();else if(S.sel.size>=q.a.length)return;S.sel.add(k);}
-  document.querySelectorAll(".opt").forEach(o=>o.classList.toggle("sel",S.sel.has(+o.dataset.k)));
-  updateGo();
-}
-function updateGo(){const q=S.list[S.i];$("goBtn").disabled=!S.done&&S.sel.size!==q.a.length;}
-
-function answer(){
-  const q=S.list[S.i];S.done=true;
-  const ok=q.a.length===S.sel.size&&q.a.every(k=>S.sel.has(k));
-  document.querySelectorAll(".opt").forEach(o=>{
-    const k=+o.dataset.k;o.disabled=true;o.classList.remove("sel");
-    if(q.a.includes(k)){o.classList.add("right");o.querySelector(".mk").textContent="○";}
-    else if(S.sel.has(k)){o.classList.add("wrong");o.querySelector(".mk").textContent="×";}
-  });
-  const letters=S.order.map((k,p)=>q.a.includes(k)?L[p]:null).filter(Boolean).join("・");
-  $("fb").innerHTML=`<div class="v ${ok?"ok":"ng"}">${ok?"正解":"不正解"}　<span class="mono" style="font-size:.85rem;color:var(--muted)">正答 ${letters}</span></div><p>${q.e}</p>`;
-  $("fb").hidden=false;
-  const h=store.h[q.id]||{t:0,c:0,last:null};h.t++;if(ok)h.c++;h.last=ok?1:0;store.h[q.id]=h;
-  const d=today();store.d={[d]:(store.d[d]||0)+1};save();
-  S.res.push({q,ok});
-  $("goBtn").textContent=S.i+1<S.list.length?"次の問題へ":"結果を見る";updateGo();
-  $("fb").scrollIntoView({behavior:"smooth",block:"nearest"});
-}
-function next(){if(S.i+1<S.list.length){S.i++;renderQ();window.scrollTo(0,0);}else finish();}
-function finish(){
-  const n=S.res.filter(r=>r.ok).length,tot=S.res.length;
-  $("rScore").textContent=n;$("rOf").textContent="/ "+tot+" 問正解";
-  const r=n/tot;$("rMsg").textContent=r===1?"全問正解。この調子で次の領域へ。":r>=.6?"間違えた問題は「苦手復習」に入っています。":"解説を読み直してから、間違いを復習しましょう。";
-  $("rList").innerHTML=S.res.map(x=>`<li><span class="${x.ok?"ok":"ng"}">${x.ok?"○":"×"}</span><span>${x.q.q}<small>${CATS[x.q.c]}</small></span></li>`).join("");
-  $("rWeak").disabled=!S.res.some(x=>!x.ok);
-  show("result");
-}
-
-$("goBtn").onclick=()=>S.done?next():answer();
-$("go5").onclick=()=>start(weightedPick(Q,5));
-$("go10").onclick=()=>start(weightedPick(Q,10));
-$("goWeak").onclick=()=>start(shuffle(weakList()).slice(0,10));
-$("quit").onclick=()=>{S.res.length?finish():(renderHome(),show("home"));};
-$("rAgain").onclick=()=>start(weightedPick(Q,5));
-$("rWeak").onclick=()=>start(shuffle(S.res.filter(x=>!x.ok).map(x=>x.q)));
-$("rHome").onclick=()=>{renderHome();show("home");};
-
-/* ===== スペクトル早見表 ===== */
-const COLS=["MSSA","MRSA","レンサ球菌・肺炎球菌","腸球菌 E. faecalis","大腸菌など腸内細菌","ESBL産生菌","緑膿菌","嫌気性菌 B. fragilis","非定型 マイコ・レジオ"];
-const SPEC=[
- ["ペニシリン系"],
- ["ペニシリンG","PCG","xxotxxxxx"],
- ["アンピシリン","ABPC・経口AMPC","xxootxxxx"],
- ["スルバクタム/アンピシリン","SBT/ABPC・経口AMPC/CVA","oxootxxox"],
- ["タゾバクタム/ピペラシリン","TAZ/PIPC","oxoootoox"],
- ["セフェム系"],
- ["セファゾリン（第1世代）","CEZ・経口CEX","oxoxtxxxx"],
- ["セフメタゾール（セファマイシン）","CMZ","txtxooxox"],
- ["セフトリアキソン（第3世代）","CTRX","txoxoxxxx"],
- ["セフタジジム（第3世代）","CAZ","xxtxoxoxx"],
- ["セフェピム（第4世代）","CFPM","oxoxoxoxx"],
- ["カルバペネム・モノバクタム"],
- ["メロペネム","MEPM","oxotoooox"],
- ["アズトレオナム","AZT","xxxxoxoxx"],
- ["その他"],
- ["レボフロキサシン","LVFX","txotttoxo"],
- ["アジスロマイシン","AZM","txtxxxxxo"],
- ["ミノサイクリン","MINO","ottxtxxxo"],
- ["クリンダマイシン","CLDM","otoxxxxtx"],
- ["メトロニダゾール","MNZ","xxxxxxxox"],
- ["ST合剤","SMX/TMP","ottxttxxx"],
- ["アミノグリコシド","GM・AMK（単独では陽性菌に使わない）","txxtotoxx"],
- ["抗MRSA薬"],
- ["バンコマイシン","VCM","ooooxxxxx"],
- ["リネゾリド・ダプトマイシン","LZD・DAP（VREにも）","ooooxxxxx"]
-];
-const MK={o:["○","mo"],t:["△","mt"],x:["×","mx"]};
-const INF=[
- ["市中肺炎（外来）","肺炎球菌、インフルエンザ菌、モラクセラ、非定型","アモキシシリン高用量（±クラブラン酸）","非定型を疑えばマクロライドまたはドキシサイクリン。キノロンは温存。"],
- ["市中肺炎（入院）","肺炎球菌、インフルエンザ菌、非定型","セフトリアキソン or SBT/ABPC ±アジスロマイシン","レジオネラを疑えば尿中抗原を確認し、キノロンかマクロライド。"],
- ["誤嚥性肺炎","口腔レンサ球菌、口腔内嫌気性菌","SBT/ABPC","耐性菌リスクがなければ緑膿菌カバーは不要。"],
- ["院内肺炎・VAP","緑膿菌、腸内細菌、MRSA","TAZ/PIPC or CFPM or MEPM（±VCM）","MRSAリスクで抗MRSA薬を追加。培養で狭域化。"],
- ["単純性膀胱炎","大腸菌","セファレキシン or ST合剤","キノロンは耐性大腸菌が多い。"],
- ["急性腎盂腎炎","大腸菌などの腸内細菌","セフトリアキソン","ESBLリスクならCMZ、重症ならカルバペネム。閉塞はドレナージ。"],
- ["腸球菌の尿路感染","E. faecalis","アンピシリン","セフェムは腸球菌に無効。"],
- ["蜂窩織炎","溶連菌、MSSA","セファゾリン（経口ならセファレキシン）","MRSAリスクでバンコマイシン。"],
- ["壊死性筋膜炎（A群溶連菌）","A群溶連菌","ペニシリンG＋クリンダマイシン","デブリドマンが最優先。CLDMは毒素抑制。"],
- ["犬・猫咬傷","Pasteurella、嫌気性菌、ブドウ球菌","アモキシシリン/クラブラン酸","静注ならSBT/ABPC。"],
- ["細菌性髄膜炎（成人）","肺炎球菌、髄膜炎菌（高齢でリステリア）","セフトリアキソン＋バンコマイシン（50歳以上でABPC追加）","デキサメタゾンを抗菌薬前か同時に。"],
- ["腹腔内感染（市中）","腸内細菌、B. fragilis","セフメタゾール or SBT/ABPC（or CTRX＋MNZ）","感染源コントロールが基本。"],
- ["胆管炎","腸内細菌、腸球菌、嫌気性菌","SBT/ABPC or CMZ（重症はTAZ/PIPCなど）","胆道ドレナージが基本。"],
- ["MSSA菌血症","MSSA","セファゾリン","VCMよりβ-ラクタムが優れる。心エコー・血培陰性化確認。"],
- ["MRSA菌血症","MRSA","バンコマイシン or ダプトマイシン","VCMはAUCで投与設計。"],
- ["CDI（初発）","C. difficile","バンコマイシン経口 or フィダキソマイシン","VCM点滴は無効。"],
- ["発熱性好中球減少症","緑膿菌を含むグラム陰性桿菌","セフェピム or TAZ/PIPC or MEPM","状況により抗MRSA薬を追加。"],
- ["A群溶連菌咽頭炎","A群溶連菌","アモキシシリン10日間","伝染性単核球症ではAMPCで皮疹。"],
- ["マイコプラズマ肺炎","M. pneumoniae","アジスロマイシン","無効ならテトラサイクリン系・キノロン系。"],
- ["淋菌感染症","N. gonorrhoeae","セフトリアキソン1 g単回","クラミジア合併に注意。"],
- ["クラミジア感染症","C. trachomatis","アジスロマイシン or ドキシサイクリン","β-ラクタムは無効。パートナーも治療。"],
- ["梅毒","T. pallidum","ベンザチンペニシリンG筋注 or AMPC内服","アレルギー時はドキシサイクリン・ミノサイクリン。"],
- ["カンジダ血症","Candida属","ミカファンギン（エキノキャンディン）","CVC抜去、眼科診察。安定後FLCZへ。"]
-];
-function renderSpec(){
-  const mask=$("maskChk").checked;
-  let h='<thead><tr><th>抗菌薬</th>'+COLS.map(c=>`<th>${c.replace(" ","<br>")}</th>`).join("")+"</tr></thead><tbody>";
-  SPEC.forEach(r=>{
-    if(r.length===1){h+=`<tr class="grp"><th colspan="${COLS.length+1}">${r[0]}</th></tr>`;return;}
-    h+=`<tr><th>${r[0]}<small>${r[1]}</small></th>`+r[2].split("").map(m=>`<td class="c ${MK[m][1]}${mask?" masked":""}">${MK[m][0]}</td>`).join("")+"</tr>";
-  });
-  $("specT").innerHTML=h+"</tbody>";
-}
-function renderInf(){
-  const mask=$("maskInf").checked;
-  $("infList").innerHTML=INF.map(r=>`<div class="inf-card${mask?" hide":""}"><h3>${r[0]}</h3><div><span class="k">主な原因菌</span>${r[1]}</div><div class="rx"><span class="k">選択</span><span>${r[2]}</span></div><div class="pt">${r[3]}</div></div>`).join("");
-}
-$("specT").addEventListener("click",e=>{const td=e.target.closest("td.masked");if(td)td.classList.remove("masked");});
-$("infList").addEventListener("click",e=>{const c=e.target.closest(".inf-card.hide");if(c)c.classList.remove("hide");});
-$("maskChk").onchange=renderSpec;$("maskInf").onchange=renderInf;
-function tab(which){const s=which==="spec";$("tabSpec").classList.toggle("on",s);$("tabInf").classList.toggle("on",!s);$("pSpec").hidden=!s;$("pInf").hidden=s;}
-$("tabSpec").onclick=()=>tab("spec");$("tabInf").onclick=()=>tab("inf");
-$("goRef").onclick=()=>{renderSpec();renderInf();show("ref");};
-$("refBack").onclick=()=>{renderHome();show("home");};
-$("goSpec").onclick=()=>start(weightedPick(Q.filter(q=>q.c>=9),5));
-$("resetBtn").onclick=()=>$("resetBox").hidden=false;
-$("resetNo").onclick=()=>$("resetBox").hidden=true;
-$("resetYes").onclick=()=>{store={h:{},d:{}};save();$("resetBox").hidden=true;renderHome();};
-renderHome();
-
-if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}
-</script>
-
-</body>
-</html>
+<nav aria-label="画面"><div class="w" id="nav"><button data-go="home">ホーム</button><button data-go="weak">苦手分析</button><button data-go="exam">模試</button><button data-go="list">問題一覧</button><button data-go="notes">要点の数値</button></div></nav>
+<main id="home">
+<div class="hero"><div class="w"><svg id="field" viewBox="-104 -104 208 208" role="img" aria-label="グラム染色の視野に見立てた習得状況"></svg>
+<div><h1>抗菌薬認定試験ドリル</h1><p id="cd" style="margin-top:12px">読み込み中</p>
+<div class="st" id="st"></div><div class="row"><button class="p" id="b-today" data-act="today" disabled>今日の20問</button><button data-act="wrong" id="b-wrong" disabled>間違い直し</button><button data-act="app" id="b-app" disabled>応用問題</button></div>
+<p id="resume" style="margin-top:14px" hidden></p></div></div></div>
+<style>.tp{display:grid;grid-template-columns:minmax(0,15em) minmax(60px,1fr) 11em auto;gap:6px 16px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.tp b{line-height:1.4}.bar{height:16px;background:light-dark(#eee8f4,#2c2338);border-radius:8px;overflow:hidden;display:flex}.bar i{background:var(--cv)}.bar i+i{background:var(--saf)}
+@media(max-width:600px){.tp{grid-template-columns:minmax(0,1fr) auto}.tp .bar{grid-column:1/-1;grid-row:2}.tp .sub{grid-row:3}.tp button{grid-row:1/2;grid-column:2}}
+.days{display:flex;gap:6px;align-items:flex-end;height:150px;margin-top:16px}.days div{flex:1;text-align:center;font-size:13px;line-height:1.3}.days i{display:block;background:var(--cv);border-radius:4px 4px 0 0;margin-block:2px}</style>
+<div class="w"><section id="need" hidden style="padding-bottom:0"><h2>問題集のデータを読み込む</h2><p style="margin:6px 0 12px">いまは応用41問だけです。「mondai-data.json」を選ぶと、予想問題集と分野別問題集の281問が加わります。データはこの端末の中だけに保存されます。</p><button class="p" data-act="imp">ファイルを選ぶ</button></section><section><div class="row" style="justify-content:space-between"><h2>分野別に解く</h2><label class="row sub">出題数 <select id="num"><option value="10">10問</option><option value="20">20問</option><option value="999">すべて</option></select></label></div>
+<p class="sub" style="margin:4px 0 10px">未解答と間違えた問題から先に出ます。</p><div id="topics"></div></section>
+<section><h2>この14日の解答数</h2><div class="days" id="days"></div></section>
+<section><h2>設定</h2><div class="row" style="margin-top:12px;gap:18px"><label class="row">試験日 <input type="date" id="ed"></label><label class="row"><input type="checkbox" id="shuf" style="min-height:24px;width:24px"> 選択肢を並べ替えて出題</label><button id="b-reset" data-act="reset">記録を消す</button></div>
+<div class="row" style="margin-top:14px"><button data-act="exp">記録を書き出す</button><button data-act="imp">ファイルを読み込む</button><input type="file" id="file" accept=".json,application/json,text/plain" hidden></div><p id="msg" role="status" style="margin-top:8px"></p>
+<p class="sub" id="sync" style="margin-top:12px">問題と記録はこの端末に保存され、オフラインでも使えます。機種変更やアプリの削除で消えるため、ときどき記録を書き出してください。</p>
+<p class="sub">予想問題集と分野別問題集の正解は、公式の解答解説と全281問を照合済みです。解説文はClaudeが短くまとめたものなので、詳しい根拠は公式の解説で確認してください。応用問題41問は問題・解答ともClaudeが作成しました。診療では添付文書と最新のガイドラインを確認してください。</p>
+<p class="sub">読み込んだ問題集の著作権は作成者にあります。mondai-data.jsonは自分の学習だけに使い、GitHubに載せたり人に渡したりしないでください。</p></section></div>
+</main>
+<main id="weak" hidden><div class="w"><section><h2>苦手分析と仕上げミックス</h2><p id="wk" style="margin:8px 0 16px"></p>
+<div class="row"><button class="p" data-act="mixw" id="b-mixw">苦手ミックス</button><button data-act="mixa">全分野ミックス</button><label class="row sub">出題数 <select id="mn"><option value="20">20問</option><option value="50">50問</option><option value="100">100問</option></select></label></div>
+<p class="sub" style="margin-top:10px">どちらも1問ずつ解説が出ます。苦手ミックスは、間違えた問題と正答率の低い3分野から出題します。時間を計るなら「模試」のミックス50問を使ってください。</p></section>
+<section><h2>分野の弱い順</h2><div id="wt" style="margin-top:8px"></div></section><section><h2>2回以上間違えた問題</h2><div id="wq" style="margin-top:8px"></div></section></div></main>
+<main id="exam" hidden><div class="w"><section><h2>模試</h2><p style="margin-top:6px">最後にまとめて採点します。途中で閉じても続きから解けます。</p>
+<p style="margin:16px 0"><label class="row">制限時間 <select id="min"><option value="60">60分</option><option value="90">90分</option><option value="100" selected>100分</option><option value="120">120分</option><option value="0">なし</option></select></label><span class="sub">実際の試験時間は受験案内で確認して合わせてください。</span></p>
+<div class="row"><button class="p" data-act="exA">予想問題集 第1回（50問）</button><button class="p" data-act="exB">予想問題集 第2回（50問）</button><button class="p" data-act="exM">ミックス 50問（応用15問を含む）</button></div></section><section><h2>模試の記録</h2><div id="hist" style="margin-top:10px"></div></section></div></main>
+<style>#q{max-width:820px;margin:auto}.op{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;width:100%;text-align:left;font-weight:500;color:var(--ink);border-color:var(--line);padding:12px;margin-top:10px;line-height:1.6}.op b{width:30px;height:30px;border-radius:50%;border:1.5px solid currentColor;text-align:center;line-height:27px}
+.op[aria-pressed=true]{border-color:var(--cv);background:var(--ok)}.op[aria-pressed=true] b{background:var(--cv);color:var(--bg)}
+.op.ok{border-color:var(--cv);background:var(--ok);opacity:1}.op.ng{border-color:var(--saf);background:var(--wash);opacity:1}.op em{font-style:normal;font-weight:700;display:block;font-size:14px;color:var(--cv)}.op.ng em{color:var(--saf)}.op:disabled{cursor:default}.op:disabled:not(.ok,.ng){opacity:.75}
+#res{margin-top:20px;padding:18px;background:var(--ok);border-radius:10px}#res.x{background:var(--wash)}#res h3{font-size:24px}
+.pg{height:8px;background:light-dark(#eee8f4,#2c2338);border-radius:4px;margin:12px 0 18px}.pg i{display:block;height:100%;background:var(--cv);border-radius:4px}
+.grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.grid button{min-width:44px;padding:4px}.grid .a{background:var(--ok)}.grid .c{outline:3px solid var(--saf)}
+details{margin-top:14px}summary{cursor:pointer;min-height:44px;padding-block:8px;font-weight:700}</style>
+<main id="quiz" hidden><div class="w"><section id="q"></section></div></main>
+<style>.it{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0;color:var(--ink);font-weight:500}.it b{display:block}.it::before{content:"";float:left;width:14px;height:14px;border-radius:50%;margin:7px 12px 20px 0;background:var(--d);border:2px solid var(--b,var(--d))}</style>
+<main id="list" hidden><div class="w"><section><h2>問題一覧</h2><div class="row" style="margin:14px 0"><input id="s" type="search" placeholder="薬剤名・菌名で検索" aria-label="検索" style="flex:1 1 220px"><select id="ft" aria-label="分野"></select><select id="fs" aria-label="状態"><option value="">すべての状態</option><option value="n">未解答</option><option value="w">間違えた</option><option value="g">習得</option><option value="f">見直し印</option><option value="m">メモ・修正あり</option></select></div>
+<div class="row"><span id="cnt"></span><button data-act="these">この条件で解く</button></div><div id="items" style="margin-top:8px"></div><button id="more" data-act="more" style="margin-top:14px">もっと見る</button></section></div></main>
+<style>dl{margin:10px 0 0}dl div{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:2px 20px;padding:9px 0;border-bottom:1px solid var(--line)}dt{font-weight:700}dd{margin:0}@media(max-width:600px){dl div{grid-template-columns:minmax(0,1fr)}}
+.nt{columns:2 440px;column-gap:48px}.nt>div{break-inside:avoid;padding-top:26px}.nt h3{color:var(--saf);font-size:20px}</style>
+<main id="notes" hidden><div class="w"><section><h2>直前に見返す数値</h2><p class="sub" style="margin-top:6px">問題集の数値にそろえています。</p><div class="nt" id="nt"></div></section></div></main>
+<script type="application/json" id="oyo">[{"id": "X1", "c": 2, "t": "VCM 2点採血からのAUC計算", "q": "60歳男性、MRSA菌血症。VCM 1回1 gを12時間毎（1時間かけて点滴）で定常状態。点滴終了1時間後の濃度は32 μg/mL、次回投与直前（点滴終了11時間後）は8 μg/mLだった。1-コンパートメントモデルで考えるとき、正しいものを2つ選べ。（ln2＝0.693）", "o": ["消失半減期は約5時間である", "AUC24は約460 μg・h/mLで、目標範囲内にあるため現行量の継続を検討する", "トラフ値が8 μg/mLと15 μg/mL未満なので、直ちに増量する", "AUC24は約230 μg・h/mLで、治療域に達していない", "AUC24は800 μg・h/mLを超えており、腎毒性の危険が高い"], "k": [1, 2], "e": "10時間で32→8と1/4になるので半減期は5時間、ke＝0.139/h。点滴終了時の濃度は約36.8。1回分のAUCは点滴中（36.8＋8）÷2×1≒22と、消失相（36.8−8）÷0.139≒208の和で約230。1日2回なのでAUC24≒460。③トラフだけで判断しない。④は12時間分の値。"}, {"id": "X2", "c": 2, "t": "目標AUCからVCMの1日量を決める", "q": "MRSA肺炎の患者。母集団解析ソフトによる推定VCMクリアランスは4.0 L/h、分布容積は42 L。目標AUC24を500 μg・h/mLとする。正しいものを2つ選べ。", "o": ["維持量は1日1,000 mgが適切である", "維持量は1日2,000 mg（例：1回1 g 12時間毎）が目安となる", "AUC24は主に分布容積で決まるため、クリアランスは考慮しなくてよい", "初回負荷量は主にクリアランスで決まる", "消失半減期は約7.3時間と推定される"], "k": [2, 5], "e": "1日量＝CL×AUC＝4.0×500＝2,000 mg。半減期＝0.693×V÷CL＝0.693×42÷4≒7.3時間。③定常状態のAUCはCLと投与量で決まる。④負荷量を決めるのは分布容積（目標濃度×V）。"}, {"id": "X3", "c": 2, "t": "高齢低体重女性の腎機能評価", "q": "80歳女性、身長145 cm、体重45 kg、血清Cr 0.60 mg/dL（酵素法）。検査票のeGFRは71 mL/min/1.73m²。AMKの投与設計を行う。正しいものを2つ選べ。", "o": ["Cockcroft-Gault式によるCCrは約53 mL/minである", "eGFR 71 mL/min/1.73m²をそのまま用い、腎機能正常者の用量で投与する", "体格の小さい患者の薬物投与設計では、体表面積補正を外した個別化eGFRを用いる", "筋肉量が少ない患者では、血清Cr値から腎機能を過小評価しやすい", "女性ではCockcroft-Gault式の値に1.18を掛ける"], "k": [1, 3], "e": "（140−80）×45÷（72×0.60）×0.85≒53 mL/min。標準化eGFRは体格の小さい人で実際の値（mL/min）より大きく出るため補正を外す。④筋肉量が少ないとCrが低く「過大」評価になる。⑤女性は×0.85。"}, {"id": "X4", "c": 2, "t": "アミノグリコシドの投与量設計", "q": "緑膿菌による腎盂腎炎。体重50 kg、推定分布容積0.30 L/kg。AMKのピーク濃度を60 μg/mLにしたい（初回投与、投与中の消失は無視する）。正しいものを2つ選べ。", "o": ["1回投与量の目安は900 mgである", "ピークが目標より低い場合、まず投与間隔を延長する", "トラフが高い場合、1回量を増やして間隔を短くする", "ピークが目標に達しトラフのみ高い場合は、投与間隔を延長する", "敗血症で分布容積が増えると、同じ投与量でもピークは高くなる"], "k": [1, 4], "e": "V＝0.30×50＝15 L、投与量＝60×15＝900 mg。AG系は1回量でピーク、投与間隔でトラフを調整する。②ピークが低ければ1回量を増やす。③毒性が増える。⑤分布容積が増えるとピークは下がる。"}, {"id": "X5", "c": 2, "t": "β-ラクタム系の%T＞MICを見積もる", "q": "MEPM 1 gを短時間で点滴した直後の血中濃度は40 μg/mL、半減期は1時間、投与間隔は8時間とする（点滴時間は無視）。起因菌のMICは5 μg/mLである。正しいものを2つ選べ。", "o": ["T＞MICは8時間中約5時間である", "T＞MICは8時間中約3時間で、投与間隔の約38%である", "1回量を2倍にすると、T＞MICも2倍に延びる", "MICが2.5 μg/mLなら、T＞MICは約6時間に延びる", "1日量を変えず点滴時間を3時間に延ばすと、T＞MICの延長が期待できる"], "k": [2, 5], "e": "40→20→10→5と3半減期＝3時間でMICに達し、3÷8≒38%。③1回量を2倍にしても延びるのは1半減期（1時間）分だけ。④MIC 2.5なら4時間。点滴時間の延長や投与回数の増加のほうが効率がよい。"}, {"id": "X6", "c": 2, "t": "血液透析患者のVCM", "q": "週3回の血液透析（ハイフラックス膜）を受けている無尿の患者がMRSA菌血症を発症した。VCMの投与設計として適切なものを2つ選べ。", "o": ["腎排泄がないため負荷投与は行わず、500 mgから開始する", "負荷投与は腎機能にかかわらず体重に基づいて行う", "維持量は原則として透析後に投与し、透析前の血中濃度で調整する", "透析ではVCMは除去されないため、投与は週1回でよい", "透析直後の採血値をそのままトラフ値とみなして評価する"], "k": [2, 3], "e": "負荷量は分布容積で決まるため腎機能で減らさない。ハイフラックス膜ではVCMが除去されるので透析後に補充し、透析前濃度で評価する。⑤透析直後は組織からの再分布（リバウンド）があり、低く見える。"}, {"id": "X7", "c": 2, "t": "VRCZのトラフ高値と中枢症状", "q": "70歳男性、侵襲性肺アスペルギルス症でVRCZ内服中。投与6日目に幻視とALT上昇を認め、トラフ値は6.8 μg/mLだった。併用薬はオメプラゾール。適切なものを2つ選べ。", "o": ["線形動態なので、トラフを半分にするには必ず投与量を半分にすればよい", "CYP2C19のPMやオメプラゾールによる阻害が、濃度上昇に関わりうる", "トラフが高いほど有効性も上がるため、同量を継続する", "日本人では副作用予防のトラフ上限4 μg/mL未満を目安に減量し、再測定する", "幻視は真菌の脳播種と考え、TDMの結果は考慮しない"], "k": [2, 4], "e": "VRCZは非線形（代謝飽和）で、減量幅以上に濃度が下がりうるため①は誤り。PMの頻度は日本人で約20%。オメプラゾールは2C19を阻害する。高トラフの幻視・肝障害は濃度依存性の副作用を疑う（播種の評価も並行する）。"}, {"id": "X8", "c": 3, "t": "DAP投与中の呼吸困難とCK上昇", "q": "MRSA菌血症でDAP 8 mg/kg/日を投与中。投与18日目に発熱、乾性咳嗽、SpO2 90%となり、CTで両側末梢優位のすりガラス影、末梢血好酸球 12%。CK 820 U/L（基準上限の約4倍）、筋痛なし。アトルバスタチンを併用中。適切なものを2つ選べ。", "o": ["好酸球性肺炎を疑い、DAPを中止して代替薬に変更する", "MRSA肺炎の合併と考え、DAPを増量する", "筋痛がないので、CKの追跡は不要である", "スタチンの併用はDAPの筋毒性と関係しない", "アトルバスタチンの休薬を検討し、CKを継続してモニタリングする"], "k": [1, 5], "e": "投与2〜4週での発熱・低酸素・浸潤影・好酸球増多はDAPによる好酸球性肺炎の典型で、中止しステロイドも検討する。②DAPは肺サーファクタントで不活化される。③④スタチン併用時は筋毒性に注意し、CKは最低週1回測る。"}, {"id": "X9", "c": 3, "t": "LZD長期投与とSSRI", "q": "脊椎のMRSA骨髄炎でLZDを21日間投与中。腎機能はCCr 25 mL/min。血小板は投与前22万→7.5万/μL。うつ病でセルトラリンを服用中。正しいものを2つ選べ。", "o": ["血小板減少は投与開始3日以内に起こるため、LZDとの関連は低い", "LZDは腎排泄型ではないため、腎機能低下例でも血小板減少のリスクは変わらない", "腎機能低下はLZDの血小板減少のリスク因子であり、代替薬への変更を検討する", "発熱・振戦・ミオクローヌス・下痢があれば、セロトニン症候群を疑う", "TZDはMAO阻害作用を持たないと確立しており、国内で骨髄炎に適応がある"], "k": [3, 4], "e": "血小板減少は10〜14日以上の投与で増え、腎機能低下では未変化体・代謝物の濃度上昇によりリスクが上がる。LZDはMAO阻害作用があり、SSRIと併用する時は観察する。⑤TZDも弱い可逆的MAO阻害作用があり、国内適応は皮膚軟部組織感染症など。"}, {"id": "X10", "c": 4, "t": "バルプロ酸内服患者のESBL菌血症", "q": "てんかんでバルプロ酸（VPA）を内服中の68歳女性。ESBL産生大腸菌による腎盂腎炎・菌血症と判明した。血行動態は安定し、尿路閉塞はない。MICはCMZ 2以下、MEPM 0.25以下、LVFX 8以上。適切なものを2つ選べ。", "o": ["MEPMはVPAの血中濃度を急激に下げるため、併用は禁忌である", "MEPMを投与し、VPAを増量して目標濃度を維持する", "VPA濃度を測定していれば、MEPMとの併用に問題はない", "LVFXへの経口ステップダウンを行う", "CMZを、腎機能に応じた用量で投与することを検討する"], "k": [1, 5], "e": "カルバペネム系との併用ではVPA濃度が1〜2日で著しく低下し、②増量でも補えない。安定した尿路由来でソースに問題がなければCMZが代替となる。④はLVFX耐性。"}, {"id": "X11", "c": 3, "t": "MSSA菌血症に中枢神経感染を合併", "q": "58歳男性。血液培養2セットからMSSAが検出され、VCMからCEZへ変更された。翌日に意識障害と項部硬直が出現し、MRIで多発小脳膿瘍を認めた。適切なものを2つ選べ。", "o": ["CEZは髄液移行が良好なので、そのまま継続する", "CEZは中枢神経感染に適さないため、髄液移行のある薬剤へ変更する", "脳膿瘍が確認されたので、心エコーを行う意義は乏しい", "感染性心内膜炎による塞栓を疑い、経食道心エコーを行う", "MSSAと判明しているため、血液培養の再検は不要である"], "k": [2, 4], "e": "CEZは髄液移行が乏しい。国内では髄膜炎用量のCTRXやMEPM等を、感受性と専門医の意見で選ぶ。③④多発性の病変はIEの塞栓を示唆し、手術適応も含めて評価する。⑤陰性化まで48〜72時間毎に再検する。"}, {"id": "X12", "c": 3, "t": "S. aureus菌血症の治療期間を判断する", "q": "CVC留置中の60歳女性。MSSA菌血症と診断し、当日にCVCを抜去しCEZを開始。開始3日目の血液培養も陽性、5日目の培養で初めて陰性化。解熱は開始5日目。心エコーで疣腫なし、人工物なし。正しいものを2つ選べ。", "o": ["CVCを抜去したので、非複雑性として14日間で終了できる", "治療期間は、CEZを開始した日から数える", "2〜4日後の血培が陽性で72時間以内に解熱しておらず、複雑性として扱う", "5日目に陰性化したため、転移病巣の検索は不要である", "血培陰性化日を起点に、少なくとも4週間の静注治療を考える"], "k": [3, 5], "e": "非複雑性の5条件（IE除外、人工物なし、2〜4日の血培陰性、72時間以内の解熱、転移病巣なし）のうち2つを満たさない。④持続菌血症では椎体炎・腸腰筋膿瘍・感染性血栓などを積極的に探す。"}, {"id": "X13", "c": 4, "t": "E. cloacae菌血症とCTRX感性の結果", "q": "胆管炎（ドレナージ済み）の72歳男性。血液培養からEnterobacter cloacaeが検出され、MICはCTRX 0.5以下、CFPM 1以下、MEPM 0.25以下。腎機能はCCr 28 mL/min。適切なものを2つ選べ。", "o": ["CTRXに感性なので、CTRX単剤へ変更する", "CFPMはAmpCに安定で、MIC 1以下なら第一選択になる", "治療中にCTRXへ耐性化することは理論上ありえない", "CFPMは腎機能にかかわらず、1回2 g 8時間毎で投与する", "CFPM投与中に意識変容やミオクローヌスが出たら、脳症を疑い中止・変更を検討する"], "k": [2, 5], "e": "E. cloacaeはAmpC過剰産生リスクの高い菌種Aで、膀胱炎等を除き3世代セフェムは避ける。④CCr 28では減量が必要で、過量はCFPM脳症（非痙攣性てんかん重積を含む）を招く。"}, {"id": "X14", "c": 4, "t": "カルバペネム「感性」のCPEをどう報告するか", "q": "尿路感染症の入院患者からKlebsiella pneumoniaeを検出。MICはMEPM 0.5、IPM 1、CMZ 64以上、LVFX 1（感性域外）、ST 感性。mCIM陽性、eCIM陽性でIMP型遺伝子を検出した。患者は安定している。正しいものを2つ選べ。", "o": ["CPEと確認されたので、2025年4月改定後の届出基準（MEPM非感性またはCPE）を満たしうる", "MEPMのMICが低いため、カルバペネマーゼ産生は否定できる", "非重症の尿路感染症であれば、感性のST合剤を選択肢にできる", "AVI/CAZ単剤が第一選択となる", "無症状になった後も、保菌に対する除菌治療を続ける"], "k": [1, 3], "e": "IMP型では低いMICの株（ステルス型）があり、MEPM 0.25 μg/mL以上なら産生を調べる。届出は感染症の原因と判断される場合が対象。④AVIはMBLを阻害しない。⑤除菌治療は行わず、接触予防策を続ける。"}, {"id": "X15", "c": 5, "t": "緑膿菌の感受性表を読む", "q": "ICU入室中の肺炎患者から緑膿菌を検出。IPM：R、MEPM：R、CAZ：S、CFPM：S、TAZ/PIPC：S、CPFX：R、AMK：R。正しいものを2つ選べ。", "o": ["すべてのβ-ラクタム系に耐性なので、DTR-PAである", "IPM・AMK・CPFXの3剤に耐性で、感染症法のMDRPの条件に合う", "CAZに感性なので、カルバペネマーゼ産生は確実に否定できる", "感性の確認された既存β-ラクタム系（CAZ等）を十分量で用いることを優先する", "MDRPなので、TAZ/CTLZを必ず使用する"], "k": [2, 4], "e": "DTR-PAは既存β-ラクタム系とキノロン系のすべてに非感性の株。本例はOprD欠損や排出ポンプによるカルバペネム耐性が考えやすい。③可能性は低いが、確実には否定できない。⑤感性の既存薬があれば温存する。"}, {"id": "X16", "c": 5, "t": "MEPM投与中に出現した非発酵菌", "q": "同種造血幹細胞移植後の45歳男性。FNでMEPMを10日間投与中に再発熱と血痰、急速な両側浸潤影が出現。血液培養からオキシダーゼ陰性のグラム陰性桿菌が検出された。正しいものを2つ選べ。", "o": ["オキシダーゼ陰性なので、緑膿菌の可能性が最も高い", "MEPM投与中に検出されたので、汚染菌と考える", "S. maltophiliaによる出血性肺炎・菌血症を疑う", "CAZに感性と報告されれば、CAZ単剤に変更する", "ST・MINO・LVFX・CFDCのうち、感性の薬剤の併用を検討する"], "k": [3, 5], "e": "カルバペネムに自然耐性のS. maltophiliaがブレイクスルー感染の代表で、血液悪性腫瘍/HSCTの出血性肺炎は致死的。①緑膿菌はオキシダーゼ陽性。④L1/L2が分解するためCAZは使わない。"}, {"id": "X17", "c": 6, "t": "劇症CDIへの対応", "q": "80歳男性。CTRX投与後の下痢でCDIと診断。発症2日目に腹部膨満が進み排便が停止、血圧82/50 mmHg、WBC 32,000/μL、乳酸5.2 mmol/L、CTで結腸径7 cm。適切なものを2つ選べ。", "o": ["VCM 1回500 mgを6時間毎に経口または経管投与し、MNZ静注を併用する", "下痢が止まったので、CDIは改善したと判断する", "イレウスではVCMの経直腸投与を加え、早期に外科へ相談する", "VCM点滴静注が腸管内濃度を最も高める", "止痢薬（ロペラミド）で腸管の安静を保つ"], "k": [1, 3], "e": "低血圧・イレウス・巨大結腸を伴う劇症CDI。④VCM静注は腸管内へほとんど移行せず無効。MNZ静注は胆汁・炎症腸管から分泌されて届く。⑤蠕動抑制薬は避ける。乳酸高値・WBC著増は手術を急ぐ所見。"}, {"id": "X18", "c": 6, "t": "抗菌薬を続けながらのCDI再発", "q": "76歳女性。IEでCTRXをあと3週間続ける必要がある。5週前にCDIをVCMで治療し改善したが、再び1日7回の水様便が出現し、毒素陽性。PPIを漫然と内服中。適切なものを2つ選べ。", "o": ["CDI治療終了から8週を超えていないため、再発とは呼ばない", "再発CDIと考え、FDXなど再発の少ない治療を検討する", "原疾患の抗菌薬が必要なので、CDI治療は終了まで待つ", "PPIの適応を見直し、不要なら中止する", "MNZの反復長期投与が最も推奨される"], "k": [2, 4], "e": "約8週以内の再発症は再発性CDI。継続抗菌薬がある例ではMNZは治療失敗が増え推奨されず、長期反復は末梢神経障害も問題。IEの抗菌薬は必要なので両方を並行して治療する。"}, {"id": "X19", "c": 6, "t": "便検査の結果が一致しないとき", "q": "入院中の70歳女性。下剤開始の翌日から軟便が3回。発熱・腹痛なし、WBC 6,200/μL。病棟の判断でCD検査が提出され、GDH陽性・トキシン陰性・NAAT陽性だった。適切なものを2つ選べ。", "o": ["NAAT陽性なので、直ちにVCM経口を開始する", "毒素産生株の保菌の可能性が高く、下剤を中止して経過をみる", "NAATが陰性化するまで検査を繰り返す", "GDH陽性なので、毒素産生株による感染と確定できる", "下剤使用中など他に下痢の原因がある患者では、検査提出の適否を見直す"], "k": [2, 5], "e": "NAATは遺伝子の存在を示すだけで、症候が合わなければ治療しない。検査前の適応判断が診断支援（DS）。③治癒確認・陰性化確認は不要。"}, {"id": "X20", "c": 7, "t": "カンジダ菌血症の初期対応", "q": "CVC留置・中心静脈栄養中の66歳男性。血液培養から酵母様真菌を検出。血行動態は不安定。過去90日にFLCZの投与歴がある。適切なものを2つ選べ。", "o": ["キャンディン系で開始し、CVCは可能な限り早期に抜去する", "菌種が判明するまで抗真菌薬は開始しない", "FLCZを第一選択とし、CVCは温存する", "眼底検査と心エコーを行い、血液培養を陰性化まで反復する", "治療期間は抗真菌薬の開始日から14日間とする"], "k": [1, 4], "e": "不安定・アゾール曝露歴ありではキャンディン系。⑤血培陰性化かつ症状消失から14日間（眼内炎・IE・骨髄炎があれば延長）。④眼症状がなくても眼底を確認する。"}, {"id": "X21", "c": 7, "t": "キャンディン系投与中の眼内炎", "q": "C. glabrata菌血症でMCFGを投与中の患者。血培は陰性化したが、8日目の眼底検査で硝子体に及ぶ白色病変を認めた。FLCZのMICは32 μg/mL。適切なものを2つ選べ。", "o": ["MCFGは眼内移行が良好なので、同量で継続する", "キャンディン系は眼内移行が乏しいため、L-AMB（±5-FC）等への変更を検討する", "FLCZを通常量で経口投与すれば十分である", "血培が陰性化したので、治療は14日間で終了する", "硝子体病変があれば眼科と連携し、硝子体内注射や硝子体手術を検討する"], "k": [2, 5], "e": "キャンディン系は眼・中枢・尿への移行が悪い。本株はFLCZに低感受性で使いにくい。眼内炎では4〜6週以上、病変が消えるまで治療する。"}, {"id": "X22", "c": 7, "t": "PJPの治療と副作用管理", "q": "リツキシマブ併用化学療法中の62歳男性。室内気でPaO2 58 mmHg、びまん性すりガラス影、BALのPneumocystis PCR陽性。ST合剤を治療量で開始し、7日目に血清K 6.1 mEq/L、Cr 1.3 mg/dL（前値0.8）。正しいものを2つ選べ。", "o": ["K上昇は感染症そのものによるため、ST合剤とは関連しない", "非HIV例では菌量が多いため、必ず緩徐に進行する", "トリメトプリムは遠位尿細管でのK排泄を抑え、高K血症を起こす", "トリメトプリムによるCr上昇は、すべて真のGFR低下を示す", "ST不耐例ではアトバコンやペンタミジンへの変更を検討する"], "k": [3, 5], "e": "TMPはアミロライド様作用で高Kを、尿細管分泌の阻害でGFR低下を伴わないCr上昇も起こす（④誤り）。②非HIV例は菌量が少なく急速に悪化しやすい。重症度と副作用に応じて代替薬を選ぶ。"}, {"id": "X23", "c": 8, "t": "結核治療の薬物相互作用", "q": "70歳男性の肺結核。INH・RFP・EB・PZAを開始する。ワルファリンを服用中で、視力は右0.3。痛風の既往がある。正しいものを2つ選べ。", "o": ["RFPの酵素誘導でワルファリンの効果が弱まるため、PT-INRを頻回に測定する", "RFPを中止した後は、ワルファリンの用量調整は不要である", "PZAは尿酸を下げるため、痛風患者に適している", "EBは視神経障害を起こすため、開始前と投与中に視力・色覚を確認する", "INHによる末梢神経障害の予防には、葉酸を投与する"], "k": [1, 4], "e": "RFPはCYP3A4・2C9等を強く誘導する。②中止後は誘導が数週かけて消え、INRが上がるため減量が要る。③PZAは尿酸排泄を抑え高尿酸血症を起こす。⑤予防はピリドキシン（ビタミンB6）。"}, {"id": "X24", "c": 8, "t": "抗結核薬による肝障害", "q": "INH・RFP・EB・PZA開始3週目。倦怠感と食欲不振があり、AST 210、ALT 260 U/L、総ビリルビン2.4 mg/dL（投与前は正常）。適切なものを2つ選べ。", "o": ["自覚症状があってもALTが基準上限の5倍以内なら、全剤を継続する", "有症状で基準上限の3倍以上なので、肝毒性のある薬剤を中止する", "改善後は1剤ずつ再開し、肝機能を確認する", "最も肝毒性が低いPZAから、まず4剤治療を再開する", "EBが肝障害の主な原因なので、EBだけを中止する"], "k": [2, 3], "e": "中止の目安は、無症状で5倍以上、有症状で3倍以上、またはビリルビン2 mg/dL以上。INH・RFP・PZAが肝毒性をもち、EBは少ない。重症例ではPZAを再投与しないことが多い。"}, {"id": "X25", "c": 8, "t": "有空洞の肺MAC症", "q": "63歳女性、線維空洞型の肺MAC症。喀痰塗抹2+、CAM感性。治療開始を検討している。適切なものを2つ選べ。", "o": ["無症状に近ければ、塗抹陽性・有空洞でも経過観察を優先する", "CAM・EB・RFPの連日投与に、初期からAMK点滴またはSM筋注の併用を検討する", "副作用を避けるため、まずCAM単剤で2か月開始する", "培養陰性化後も、約1年以上は治療を継続する", "週3日投与法を選択する"], "k": [2, 4], "e": "有空洞・塗抹陽性は治療開始が推奨され、空洞例は連日投与＋初期AG。③CAM単剤は耐性化を招く。⑤週3日は空洞のない非重症の結節・気管支拡張型が対象。培養陰性化から最低1年が目安。"}, {"id": "X26", "c": 11, "t": "FNに抗MRSA薬を加える場面", "q": "急性白血病の化学療法中の患者（好中球 50/μL）。CFPM開始48時間後も38.5℃が続くが、血行動態は安定。CVC刺入部に発赤・圧痛・排膿がある。適切なものを2つ選べ。", "o": ["48時間で解熱しない場合は、全例でMEPM＋VCMに変更する", "好中球数が低いので、CVCの評価は回復後に行う", "刺入部感染があるため、培養採取のうえ抗MRSA薬の追加を検討する", "発熱が4〜7日以上続けば、深在性真菌症の検索（CT、バイオマーカー等）を行う", "抗MRSA薬を開始したら、培養陰性でも好中球回復まで続ける"], "k": [3, 4], "e": "FNでの抗MRSA薬は、カテーテル感染・皮膚軟部組織感染・血行動態不安定・GPC陽性などの場合に加える。①安定した発熱持続だけで変更しない。⑤2〜3日でグラム陽性菌の証拠がなければ中止する。"}, {"id": "X27", "c": 11, "t": "ショックを伴わない敗血症疑い", "q": "72歳男性。発熱と軽度の意識変容で来院。血圧124/70 mmHg、乳酸1.4 mmol/L。感染症か非感染性疾患かはっきりしない。SSCGの考え方に沿うものを2つ選べ。", "o": ["感染の可能性があれば、評価の前に必ず広域抗菌薬を投与する", "速やかに評価し、感染の懸念が続くなら3時間以内に抗菌薬を投与する", "ショックを伴う敗血症でも、3時間以内の投与でよい", "PCT値だけで抗菌薬開始の要否を決める", "培養の採取は、抗菌薬の投与を大きく遅らせない範囲で投与前に行う"], "k": [2, 5], "e": "ショックあり、または敗血症がほぼ確実なら1時間以内。ショックがなく「敗血症の可能性」の段階では、迅速に評価して3時間以内。④PCTは開始の判断より終了の判断で役立つ。"}, {"id": "X28", "c": 10, "t": "高齢者の細菌性髄膜炎", "q": "72歳男性、糖尿病。発熱・頭痛・意識障害で搬送。髄液は細胞数2,800/μL（多核球90%）、糖比0.2。グラム染色では菌を認めない。巣症状と意識障害があり、頭部CTを先に行うことになった。適切なものを2つ選べ。", "o": ["血液培養を採取し、CTや腰椎穿刺を待たずに抗菌薬を開始する", "リステリアはCTRXでカバーできるため、ABPCは不要である", "リステリアを含めた選択（ABPCの追加等）とデキサメタゾンの同時投与を検討する", "グラム染色が陰性なので、細菌性髄膜炎は否定的である", "デキサメタゾンは抗菌薬開始の翌日から投与する"], "k": [1, 3], "e": "50歳以上・免疫低下ではリステリアを想定する。セフェム系は無効で、ABPC（±GM）が基本。VCM＋CTRXまたはMEPM＋VCM等で耐性肺炎球菌もカバーする。③ステロイドは直前〜同時が原則。"}, {"id": "X29", "c": 10, "t": "劇症型レンサ球菌感染症", "q": "45歳男性、既往なし。左下腿の打撲2日後から、発赤の範囲を越える激痛と水疱、血圧78/40 mmHg。創部のグラム染色で連鎖状グラム陽性球菌。適切なものを2つ選べ。", "o": ["既往がないので、壊死性軟部組織感染症は考えにくい", "緊急のデブリドマンを行い、繰り返す", "CTでガス像がなければ、手術は不要である", "GASと判明してもMEPM＋VCMを治療終了まで続ける", "高用量ペニシリン系に、毒素産生抑制を目的にCLDMを併用する"], "k": [2, 5], "e": "type II（GAS）は健常者にも起こり、ガスを伴わないことが多い。菌量が多いとPBP発現が低下しペニシリンの効果が落ちる（Eagle効果）ため、リボソームに作用するCLDMの併用に意味がある。④判明後は狭域化。五類全数届出の対象。"}, {"id": "X30", "c": 10, "t": "Enterococcus faecalisの心内膜炎", "q": "74歳男性、大動脈弁の自己弁IE。血液培養からE. faecalis（ABPC感性、GMの高度耐性あり）。CCr 35 mL/min。適切なものを2つ選べ。", "o": ["ABPC＋CTRXの併用は、GM高度耐性や腎機能低下例で選択肢になる", "CTRX単剤で、十分な殺菌効果が得られる", "GM高度耐性でも、GMを増量すれば相乗効果が得られる", "腸球菌はABPC単剤では静菌的なため、併用が基本となる", "治療期間は2週間でよい"], "k": [1, 4], "e": "E. faecalisはセフェムに自然耐性だが、ABPCとCTRXが異なるPBPを飽和し相乗的に殺菌する。③高度耐性（HLAR）では相乗効果が失われる。⑤ABPC＋CTRXは6週間が標準。"}, {"id": "X31", "c": 9, "t": "妊婦梅毒とペニシリンアレルギー", "q": "28歳、妊娠14週。早期梅毒と診断。ペニシリンでアナフィラキシーの確実な既往がある。適切なものを2つ選べ。", "o": ["脱感作を行ったうえで、ペニシリンで治療する", "DOXYに変更し、28日間投与する", "AZM単回投与が、胎児への感染を確実に防ぐ", "妊娠中は治療を延期し、分娩後に開始する", "治療開始後のJarisch-Herxheimer反応では、発熱に加え子宮収縮・胎児心拍に注意する"], "k": [1, 5], "e": "先天梅毒を防ぐ効果が確立しているのはペニシリンのみ。②テトラサイクリン系は妊婦に避ける。③AZMは胎盤移行が乏しく耐性も多い。④早期の治療ほど胎児を守れる。"}, {"id": "X32", "c": 9, "t": "キノロン耐性時代の尿道炎", "q": "29歳男性。3日前からの膿性尿道分泌物。グラム染色で白血球内にグラム陰性双球菌。薬物アレルギーなし。適切なものを2つ選べ。", "o": ["LVFX 500 mgの経口を第一選択とする", "CTRX 1 gを単回点滴静注する", "淋菌と確認されたら、クラミジアの検査は不要である", "クラミジアの核酸増幅検査を同時に行い、パートナーの検査・治療も勧める", "培養は感度が低いので、感受性検査の意義はない"], "k": [2, 4], "e": "国内の淋菌はキノロン・テトラサイクリン・経口セフェムに高率に耐性。合併クラミジアは20〜30%。⑤耐性監視のため培養・感受性検査は重要。"}, {"id": "X33", "c": 13, "t": "パキロビッド処方時の確認", "q": "74歳女性、COVID-19発症2日目。eGFR 42 mL/min。アムロジピン、シンバスタチン、リバーロキサバンを服用中。ニルマトレルビル／リトナビルの処方提案があった。正しいものを2つ選べ。", "o": ["リトナビルはCYP3A4を誘導するため、併用薬の濃度は下がる", "ニルマトレルビルは1回150 mgへ減量し、リトナビルは1回100 mgとする", "リバーロキサバンは出血リスクのため併用禁忌で、薬剤の再考が必要である", "シンバスタチンは通常量のまま併用できる", "相互作用の多い患者では抗ウイルス薬の選択肢がない"], "k": [2, 3], "e": "eGFR 30以上60未満ではニルマトレルビルを半減。①リトナビルは主にCYP3A4とP-gpを強く阻害。④シンバスタチンは濃度上昇で横紋筋融解症の危険があり併用しない。⑤レムデシビルやモルヌピラビルを検討できる。"}, {"id": "X34", "c": 13, "t": "腎機能低下例のオセルタミビル", "q": "82歳女性、施設入所中。CCr 22 mL/min。同室者がインフルエンザを発症した。本人は無症状。正しいものを2つ選べ。", "o": ["治療に用いる場合、1回75 mg 1日1回に減量する", "予防投与でも、1回75 mg 1日2回とする", "腎機能低下例では、オセルタミビルは肝代謝なので調節不要である", "予防に用いる場合、1回75 mgを隔日投与とする", "ワクチンを接種していれば、曝露後予防の検討は不要である"], "k": [1, 4], "e": "CCr 10超30以下では、治療75 mg 1日1回、予防75 mg隔日。③活性体は腎排泄。⑤高齢者施設の集団感染対策では、接種の有無にかかわらず予防投与を検討する。"}, {"id": "X35", "c": 12, "t": "歯科処置前の予防投与の相談", "q": "歯科から疑義照会。人工弁置換術後の58歳男性、明日に抜歯予定。小児期にアモキシシリンで「全身じんましんと呼吸困難」があった。適切なものを2つ選べ。", "o": ["人工弁患者では、抜歯時の予防投与は不要である", "高度リスク群なので、抜歯前の予防投与の対象である", "AMPC 2 gを処置30分前に内服する", "経口第3世代セフェムを、処置後から3日間内服する", "CLDM・AZM・CAM等の代替薬から、相互作用や副作用を考えて選び、処置1時間前に単回投与する"], "k": [2, 5], "e": "人工弁は高度リスク。即時型・重症のアレルギー歴なのでAMPCは避ける。国内GLではCLDM 600 mg等が代替に挙がるが、AHAはCDIの点から近年CLDMを推奨していない。③AMPCを使う場合も1時間前。④術後の漫然投与は不要。"}, {"id": "X36", "c": 12, "t": "静注から経口への切替提案", "q": "肺炎球菌性肺炎の66歳男性。ABPC静注4日目、36.6℃、SpO2 96%（室内気）、食事摂取良好。酸化マグネシウムを服用中。適切なものを2つ選べ。", "o": ["CRPが正常化するまで、静注を継続する", "セフカペンピボキシルに切り替える", "AMPC高用量の経口に切り替え、合計5〜7日程度で終了する", "仮にLVFXへ切り替えるなら、酸化マグネシウムと服用時間をずらす", "胸部X線の陰影が消えるまで、抗菌薬を続ける"], "k": [3, 4], "e": "解熱・呼吸/循環安定・経口可能なら切替の適応。ペニシリン感性ならAMPC（利用率74〜92%）。②経口3世代は14〜25%と低い。④金属カチオンとキレートを作り吸収が落ちる（LVFXを先に、1〜2時間あける）。①⑤CRP・X線の正常化は終了条件ではない。"}, {"id": "X37", "c": 4, "t": "CFPM投与中の意識障害", "q": "78歳女性、CCr 18 mL/min。CFPM 1回1 gを8時間毎で投与中、5日目から傾眠・失語・ミオクローヌスが出現した。頭部CTに異常なし、血糖・電解質は正常。適切なものを2つ選べ。", "o": ["CFPM脳症を疑い、脳波検査を検討する", "投与開始から5日目なので、薬剤性は否定的である", "CFPMを中止し、重症例では血液透析による除去も考慮する", "CFPMは肝代謝型なので、腎機能は関連しない", "痙攣が明らかでなければ、CFPMを継続する"], "k": [1, 3], "e": "腎機能に対して過量。発症は開始後4〜5日が多く、非痙攣性てんかん重積を脳波で確認する。中止で数日以内に回復することが多い。CFPMは約80%が未変化体で尿中に排泄され、透析で除去される。"}, {"id": "X38", "c": 11, "t": "CRBSIとDTPの読み方", "q": "CVCを留置した55歳男性の発熱。同時採取した血液培養は、CVC血が9時間後、末梢血が12時間後に陽性化し、いずれもS. epidermidis（メチシリン耐性）だった。血行動態は安定し、代替の血管確保が困難である。適切なものを2つ選べ。", "o": ["CNSなので、2セット陽性でも汚染と判断する", "DTPが3時間（120分以上）で、CRBSIを支持する", "DTPは末梢血が先に陽性化した場合に有意となる", "S. epidermidisなので、CVCの温存は絶対に認められない", "安定例では、VCM全身投与と抗菌薬ロック療法による温存を選択できる場合がある"], "k": [2, 5], "e": "DTP＝12−9＝3時間≥2時間で有意。同一菌種が複数セットで陽性なら真の菌血症と考える。S. aureus・緑膿菌・カンジダ、敗血症性ショック、トンネル感染では抜去する。"}, {"id": "X39", "c": 12, "t": "グラム陰性桿菌菌血症の治療期間", "q": "腎盂腎炎による大腸菌（感性良好）菌血症の64歳女性。CTRX開始翌日に解熱、尿路閉塞なし、免疫不全なし。6日目にPCTは最高値12→1.5 ng/mL。適切なものを2つ選べ。", "o": ["菌血症なので、一律14日以上の静注が必要である", "CTRX終了前に、血液培養の陰性化を必ず3回確認する", "臨床的に安定した単純性菌血症なら、合計7日間程度の治療を検討できる", "PCTが0.1 ng/mL未満になるまで終了できない", "感性があり安定していれば、吸収のよい経口薬への切替を検討できる"], "k": [3, 5], "e": "RCTで7日間は14日間に非劣性。④敗血症などでのPCTの終了目安は0.5 ng/mL未満またはピークから80%以上低下（本例は約88%低下）。②反復培養が必須なのは主にS. aureusやカンジダ。"}, {"id": "X40", "c": 1, "t": "検査の的中率を計算する", "q": "ある迅速検査の感度は90%、特異度は90%である。有病率（検査前確率）10%の集団1,000人に行った。正しいものを2つ選べ。", "o": ["陽性的中率は90%である", "陽性的中率は50%である", "陰性的中率は約90%である", "検査前確率の低い患者に検査を広げると、陽性的中率は下がる", "感度・特異度は、有病率が変わると必ず変化する"], "k": [2, 4], "e": "患者100人中90人が陽性、非患者900人中90人が偽陽性。陽性的中率＝90÷180＝50%、陰性的中率＝810÷820≒98.8%。CDIや尿培養を無症状者に出さない理由（診断支援）を数字で説明できる。"}, {"id": "X41", "c": 12, "t": "AUDとDOTを読む", "q": "ある病棟の1か月。延べ入院患者日数8,400日、MEPM総使用量1,260 g、MEPM投与の延べ日数（DOT）560日。MEPMのDDDは3 gとする。正しいものを2つ選べ。", "o": ["AUDは50 DDDs/1,000 patient-daysである", "DOTは約50 days/1,000 patient-daysである", "AUD/DOT比は0.75で、1日平均投与量は約2.25 gと推定できる", "AUD/DOT比が1未満なら、必ず不適切な過少投与である", "DOTは、1日投与量が多いほど大きくなる"], "k": [1, 3], "e": "AUD＝1,260÷3÷8,400×1,000＝50。DOT＝560÷8,400×1,000≒66.7。比0.75×3 g＝2.25 g/日（1,260÷560とも一致）。④腎機能低下による適正な減量でも下がる。⑤DOTは投与量に影響されない。"}]</script>
+<script>{
+const T=['','検査・微生物の基礎','PK/PD・TDM','MRSA・VRE','ESBL・AmpC・CRE','緑膿菌・非発酵菌','CDI・消化器・肝炎','真菌','呼吸器・抗酸菌','尿路・性感染症','髄膜炎・皮膚・骨・IE','敗血症・免疫不全','適正使用・外来・歯科','ウイルス'];
+const N=[['PK/PDとTDM',[['バンコマイシン','AUC24 400〜600 μg・h/mL。初回負荷 25〜30 mg/kg'],['テイコプラニン','トラフ 15〜30、複雑性・重症は 20〜40 μg/mL'],['アミノグリコシド系','Cpeak/MIC 8〜10以上。トラフは低く保つ'],['ボリコナゾール','トラフ 1以上〜4 μg/mL未満'],['キノロン系（陰性菌）','AUC/MIC 125以上'],['ダプトマイシン','MRSA菌血症 6〜10、VRE 8〜12 mg/kg（適応外）。CKは週1回以上'],['コリスチン負荷量','900万単位（270 mg CBA相当）'],['VCM点滴速度','1 gは1時間以上、500 mgあたり30分以上']]],
+['黄色ブドウ球菌菌血症',[['非複雑性の5条件','IE除外、人工物なし、2〜4日の血培陰性、72時間以内の解熱、転移病巣なし'],['治療期間','非複雑性2週以上、複雑性4週以上。血培陰性化日から'],['MSSA','CEZ 2 g 8時間毎。中枢神経感染では使わない']]],
+['耐性グラム陰性菌',[['AVIが阻害するもの','クラスA・C・OXA-48-like。MBL（B）は不可'],['国内のCPE','IMP型 80〜90%、NDM型 5〜15%'],['CRE届出（2025年4月〜）','MEPM非感性、またはCPE確認株'],['CPEスクリーニング','MEPM MIC 0.25 μg/mL以上'],['AmpC高リスク菌種','E. cloacae、K. aerogenes、C. freundii'],['CFPMのSDD','MIC 4〜8。ESBLを否定し2 g 8時間毎・3時間点滴'],['CMZ','1 g 8時間毎。MIC 8以上の非UTI等は6時間毎を検討'],['MDRP（感染症法）','IPM・AMK・CPFXの3剤に耐性'],['DTR-PA','既存β-ラクタム系とキノロン系すべてに非感性']]],
+['CDI',[['診断の流れ','GDH→トキシン→不一致ならNAAT。治癒確認はしない'],['重症（IDSA）','WBC 15,000以上、またはCr 1.5 mg/dL超'],['劇症','VCM 500 mg 6時間毎＋MNZ静注 500 mg 8時間毎'],['再発','約8週以内。初回後10〜20%、再発例40〜65%']]],
+['真菌',[['カンジダスコア','TPN 1、手術 1、多部位定着 1、重症敗血症 2。3点以上'],['カンジダ菌血症','眼底検査・心エコー。陰性化＋症状消失から14日'],['自然耐性','C. krusei＝FLCZ、C. parapsilosis＝キャンディン低感受性']]],
+['肺炎・抗酸菌',[['A-DROP','男70/女75歳以上、BUN 21以上、SpO2 90%以下、意識障害、収縮期90以下。3＝重症、4〜5＝超重症'],['非定型肺炎','6項目中4項目以上（白血球を除くと5項目中3項目以上）'],['結核標準治療','2HREZ＋4HR。延長する場合は＋3か月'],['肺MAC症','空洞なし：連日または週3日。空洞あり：連日＋初期AG']]],
+['髄膜炎・IE・敗血症',[['髄膜炎の期間','髄膜炎菌7日、肺炎球菌10〜14日、リステリア21日以上'],['デキサメタゾン','抗菌薬の直前〜同時。遅れても4時間以内'],['Duke 2023 確診','大2／大1＋小3／小5'],['歯科でのIE予防','AMPC 2 gを処置1時間前に単回'],['敗血症の抗菌薬','ショックは1時間以内、可能性のみでショックなしは3時間以内'],['MASCC','21点以上が低リスク'],['血培の感度','1セット73.1%、2セット89.7%、3セット98.2%'],['CRBSIのDTP','カテーテル血が120分以上早い']]],
+['性感染症・ウイルス・使用量',[['淋菌','CTRX 1 g単回。播種性は7日間'],['梅毒','早期240万単位×1回、後期×3回（週1回）'],['ニルマトレルビル','eGFR 30以上60未満で150 mgに減量'],['オセルタミビル','CCr 10超30以下：治療75 mg 1日1回、予防は隔日'],['AWaRe','日本はAccess 23.2%、目標60%以上'],['AUD／DOT','使用量÷DDD÷患者日数×1,000／投与日数÷患者日数×1,000']]]];
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));v===null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+const day=()=>{const d=new Date;return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)};
+let Q=[],M={},S={ep:0,r:{},k:{},f:{},log:{},x:{},ed:['2027-01-25',0]},Z=null,view='home',lim=30,ref=null,synced=false,timer=0,busy=false,again=false;
+const dev=ls('dr-dev')||Math.random().toString(36).slice(2,8);ls('dr-dev',dev);
+// aへbの新しい記録を取り込む。変化があればtrue
+function merge(a,b){if(!b)return false;let ch=false;if((b.ep||0)>(a.ep||0)){for(const k of['r','k','f','log','x'])a[k]={};a.ep=b.ep;ch=true}else if((b.ep||0)<(a.ep||0))return false;
+ for(const k of['r','k','f'])for(const i in b[k]||{}){const n=b[k][i],o=a[k][i];if(!o||n.t>o.t){a[k][i]=n;ch=true}}
+ for(const d in b.log||{})for(const v in b.log[d]){const n=b.log[d][v],o=(a.log[d]||={})[v];if(!o||n[0]>o[0]){a.log[d][v]=n;ch=true}}
+ for(const i in b.x||{})if(!a.x[i]){a.x[i]=b.x[i];ch=true}
+ if(b.ed&&b.ed[1]>a.ed[1]){a.ed=b.ed;ch=true}return ch}
+const FIX=1798210747000;function refix(){let c=false;for(const i of["C33","C34","C54"]){const o=S.r[i];if(o&&o.t<FIX){S.r[i]={...o,b:0,d:day(),t:FIX};c=true}}return c}
+merge(S,ls('dr-s'));refix();Z=ls('dr-z');
+function save(){ls('dr-s',S);clearTimeout(timer);timer=setTimeout(push,1200)}
+async function push(){if(!ref||!synced)return;if(busy){again=true;return}busy=true;try{await ref.set({j:JSON.stringify(S)});$('sync').textContent='記録はあなた専用の領域に保存され、ほかの端末でも続きから使えます。'}catch(e){$('sync').textContent='同期できませんでした。記録はこの端末に残っています。'}busy=false;if(again){again=false;push()}}
+const key=q=>S.k[q.id]?.k||q.k,good=(q,a)=>a.length===2&&a.every(i=>key(q).includes(i));
+const stt=q=>{const r=S.r[q.id];return !r?'n':!r.l?'w':r.b>=2?'g':'l'};
+const dot={n:'--d:transparent;--b:#a99bbb',l:'--d:#e58aa9',w:'--d:#c9215c',g:'--d:#7a4cc0'};
+function rec(q,ok,unsure){const o=S.r[q.id]||{n:0,c:0,b:0},b=ok?(unsure?Math.min(o.b,1):Math.min(o.b+1,5)):0;
+ S.r[q.id]={n:o.n+1,c:o.c+(ok?1:0),l:ok?1:0,b,d:day()+(ok&&!unsure?[1,2,4,8,14,21][b]:ok?1:0),t:Date.now()};
+ const g=(S.log[day()]||={}),e=g[dev]||[0,0];g[dev]=[e[0]+1,e[1]+(ok?1:0)]}
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const rank=q=>({w:0,n:1,l:2,g:3})[stt(q)],prio=a=>shuffle(a).sort((x,y)=>rank(x)-rank(y));
+function left(){const m=S.ed[0].split('-').map(Number);return Math.floor(Date.UTC(m[0],m[1]-1,m[2])/864e5)-day()}
+function due(){return Q.filter(q=>{const r=S.r[q.id];return r&&r.d<=day()}).sort((a,b)=>S.r[a.id].b-S.r[b.id].b)}
+function start(qs,name,o={}){if(!qs.length)return;Z={name,ids:qs.map(q=>q.id),i:0,a:{},p:{},done:{},un:{},exam:!!o.exam,end:o.min?Date.now()+o.min*6e4:0,sub:false};for(const q of qs)Z.p[q.id]=ls('dr-shuf')?shuffle([1,2,3,4,5]):[1,2,3,4,5];ls('dr-z',Z);go('quiz')}
+function go(v){view=v;for(const m of document.querySelectorAll('main'))m.hidden=m.id!==v;for(const b of $('nav').children)b.dataset.go===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current');
+ if(v!=='quiz'&&location.hash!=='#'+v)history.replaceState(null,'','#'+v);draw();scrollTo(0,0)}
+function draw(){if(!Q.length)return;({home,weak,exam,quiz,list,notes})[view]()}
+function home(){const c={n:0,l:0,w:0,g:0};Q.forEach(q=>c[stt(q)]++);
+ const R=88,n=Q.length;$('field').innerHTML='<circle r="102" fill="#1a0b33"/><circle r="97" fill="#fbe9ef"/>'+Q.map((q,i)=>{const r=R*Math.sqrt((i+.5)/n),t=i*2.39996,s=stt(q),x=(r*Math.cos(t)).toFixed(1),y=(r*Math.sin(t)).toFixed(1);return s==='n'?`<circle cx="${x}" cy="${y}" r="3.2" fill="none" stroke="#c9b3cf" stroke-width="1"/>`:`<circle cx="${x}" cy="${y}" r="3.9" fill="${{l:'#e58aa9',w:'#c9215c',g:'#46217c'}[s]}"/><circle cx="${x-1.1}" cy="${y-1.2}" r="1" fill="#fff" opacity=".45"/>`}).join('');
+ const L=left(),d=due().length,per=Math.ceil(c.n/Math.max(1,L-5));
+ $('cd').innerHTML=L>0?`<span class="big">${L}<small>日後が試験</small></span><br>今日の目安は新しい問題${per}問と復習${d}問`:L===0?'今日が試験日です。':'試験日を設定してください。';
+ $('st').innerHTML=[['g','習得','#a27be0'],['l','学習中','#e58aa9'],['w','間違い','#ff4f86'],['n','未解答','transparent']].map(([k,t,x])=>`<span style="--d:${x};${k==='n'?'--b:#c9b8e3':''}">${t} ${c[k]}</span>`).join('');
+ $('b-today').disabled=$('b-app').disabled=false;$('b-wrong').disabled=!c.w;$('b-wrong').textContent=`間違い直し（${c.w}）`;
+ const rs=$('resume');rs.hidden=!Z||Z.sub;if(Z&&!Z.sub)rs.innerHTML=`<button data-act="resume">「${esc(Z.name)}」の続き（${Object.keys(Z.exam?Z.a:Z.done).length}/${Z.ids.length}問）</button>`;
+ $('topics').innerHTML=T.slice(1).map((t,i)=>{const a=Q.filter(q=>q.c===i+1);if(!a.length)return "";const g=a.filter(q=>stt(q)==='g').length,s=a.filter(q=>stt(q)!=='n'),h=s.filter(q=>S.r[q.id].l).length;return `<div class="tp"><b>${t}</b><div class="bar" role="img" aria-label="習得${g}問、学習中${s.length-g}問、全${a.length}問"><i style="width:${g/a.length*100}%"></i><i style="width:${(s.length-g)/a.length*100}%"></i></div><span class="sub">${s.length?`正答率 ${Math.round(h/s.length*100)}%`:'未着手'}・全${a.length}問</span><button data-topic="${i+1}">解く</button></div>`}).join('');
+ const D=[...Array(14)].map((_,i)=>{const k=day()-13+i,v=Object.values(S.log[k]||{}).reduce((s,e)=>s+e[0],0);return[new Date(k*864e5),v]}),mx=Math.max(20,...D.map(x=>x[1]));
+ $('days').innerHTML=D.map(([d,v])=>`<div>${v||''}<i style="height:${Math.max(v?4:1,v/mx*100)}px"></i>${d.getUTCDate()}</div>`).join('');
+ if(document.activeElement!==$('ed'))$('ed').value=S.ed[0];$('shuf').checked=!!ls('dr-shuf')}
+// 分野ごとの累計正答率。5回以上解いた分野だけ順位を付ける
+function rankT(){return T.slice(1).map((t,i)=>{let n=0,c=0,w=0;for(const q of Q)if(q.c===i+1){const o=S.r[q.id];if(o){n+=o.n;c+=o.c;if(!o.l)w++}}return{t,i:i+1,n,c,w,p:n?c/n:1}}).sort((a,b)=>(b.n>=5)-(a.n>=5)||(a.n>=5?a.p-b.p:b.n-a.n))}
+const miss=q=>{const o=S.r[q.id];return o?o.n-o.c:0};
+function weak(){const R=rankT(),k=R.filter(x=>x.n>=5),bad=k.filter(x=>x.p<.8).slice(0,3);
+ $('wk').textContent=!k.length?'まだ判定できる記録がありません。同じ分野を5回以上解くと、弱い順に並びます。まず全分野ミックスを解いてみてください。':bad.length?`いま優先したい分野は「${bad.map(x=>x.t).join('」「')}」です。`:'判定できた分野は、すべて正答率80%以上です。';
+ $('b-mixw').disabled=!Q.some(q=>stt(q)==='w')&&!bad.length;
+ $('wt').innerHTML=R.map(x=>`<div class="tp"><b>${x.t}</b><div class="bar" role="img" aria-label="正答率"><i style="width:${x.n>=5?x.p*100:0}%"></i></div><span class="sub">${x.n>=5?`正答率 ${Math.round(x.p*100)}%（${x.c}/${x.n}回）`:`${x.n}回解答・判定前`}</span><button data-topic="${x.i}">解く</button></div>`).join('');
+ const m=Q.filter(q=>miss(q)>1).sort((a,b)=>miss(b)-miss(a)).slice(0,20);
+ $('wq').innerHTML=m.map(q=>`<button class="it" data-one="${q.id}" style="${dot[stt(q)]}"><b>${esc(q.t)}</b><span class="sub">${miss(q)}回間違い・${src(q)}・${T[q.c]}</span></button>`).join('')||'<p>まだありません。</p>'}
+function exam(){const a=Object.entries(S.x).sort((x,y)=>y[0]-x[0]);$('hist').innerHTML=a.length?a.map(([t,x])=>{const d=new Date(+t);return `<div class="tp"><b>${esc(x.n)}</b><div class="bar"><i style="width:${x.c/x.q*100}%"></i></div><span>${x.c}/${x.q}問（${Math.round(x.c/x.q*100)}%）</span><span class="sub">${d.getMonth()+1}月${d.getDate()}日</span></div>`}).join(''):'<p>まだ受けていません。残り2週間で第1回、残り1週間で第2回を解くと、仕上がりを比べられます。</p>'}
+const CN='①②③④⑤';
+const src=q=>({A:'予想問題集 第1回 問',B:'予想問題集 第2回 問',C:'分野別問題集 問題',X:'応用問題 '})[q.id[0]]+q.id.slice(1);
+function quiz(){if(!Z){go('home');return}if(Z.sub){result();return}
+ const q=M[Z.ids[Z.i]],a=Z.a[q.id]||[],p=Z.p[q.id],dn=Z.done[q.id],n=Z.ids.length,K=key(q),ok=dn&&good(q,a),F=S.f[q.id]?.v,kk=S.k[q.id]||{};
+ const ex=q.e.replace(/[①-⑤]/g,c=>CN[p.indexOf(CN.indexOf(c)+1)]);
+ $('q').innerHTML=`<div class="row" style="justify-content:space-between"><span><b>${esc(Z.name)}</b>　${Z.i+1}/${n}問</span><span class="row">${Z.end?'<b id="clk"></b>':''}<button data-act="quit">中断</button></span></div><div class="pg"><i style="width:${(Z.i+(dn?1:0))/n*100}%"></i></div>
+ <p class="sub">${src(q)}　${T[q.c]}</p><h2 tabindex="-1" id="qh" style="font-size:22px;margin:4px 0 12px">${esc(q.t)}</h2><p>${esc(q.q)}</p>
+ ${p.map((o,i)=>{const s=a.includes(o),k=K.includes(o),m=dn?(k?'ok':s?'ng':''):'';return `<button class="op ${m}" data-op="${o}" aria-pressed="${s}" ${dn?'disabled':''}><b>${i+1}</b><span>${m==='ok'?`<em>正しい${s?'（選択）':''}</em>`:m==='ng'?'<em>誤り（選択）</em>':''}${esc(q.o[o-1])}</span></button>`}).join('')}
+ <div class="row" style="margin-top:18px">${dn?`<button class="p" data-act="next">${Z.i+1<n?'次の問題':'結果を見る'}</button>`:Z.exam?`<button data-act="prev" ${Z.i?'':'disabled'}>前へ</button><button class="p" data-act="next">${Z.i+1<n?'次へ':'採点する'}</button>`:`<button class="p" data-act="ans" ${a.length===2?'':'disabled'}>解答する</button><label class="row"><input type="checkbox" id="un" style="width:24px;min-height:24px" ${Z.un[q.id]?'checked':''}> 自信がない</label>`}<button data-act="flag" aria-pressed="${!!F}">${F?'見直し印を外す':'見直し印を付ける'}</button></div>
+ ${dn?`<div id="res" class="${ok?'':'x'}"><h3>${ok?'正解':'不正解'}</h3><p><b>正しい選択肢：${K.map(k=>p.indexOf(k)+1).sort().join('、')}</b>${K.length>2?'（このうち2つを選べば正解）':''}</p><p style="margin-top:8px">${esc(ex)}</p></div>
+ <details ${kk.k||kk.m?'open':''}><summary>正解の修正とメモ</summary><p class="sub">改訂などで正解が変わったときは、正しい選択肢を2つ選んで保存します。</p><div class="row" style="margin:8px 0">${p.map((o,i)=>`<label class="row"><input type="checkbox" id="k${o}" style="width:24px;min-height:24px" ${K.includes(o)?'checked':''}>${i+1}</label>`).join('')}</div><textarea id="memo" rows="3" style="width:100%" aria-label="メモ" placeholder="覚え方や補足">${esc(kk.m||'')}</textarea><div class="row" style="margin-top:8px"><button data-act="memo">保存</button><span id="mm" role="status"></span></div></details>`:''}
+ ${Z.exam?`<details><summary>問題番号から選ぶ・採点する</summary><div class="grid">${Z.ids.map((i,j)=>`<button data-j="${j}" class="${Z.a[i]?.length===2?'a':''} ${j===Z.i?'c':''}">${j+1}</button>`).join('')}</div><button class="p" data-act="submit" style="margin-top:14px">ここまでで採点する</button></details>`:''}`;clock()}
+function submit(){let c=0;for(const i of Z.ids){const q=M[i],a=Z.a[i]||[],ok=good(q,a);if(ok)c++;if(a.length===2)rec(q,ok,false);else if(!S.r[i])continue}
+ S.x[Date.now()]={n:Z.name,c,q:Z.ids.length};Z.sub=true;ls('dr-z',Z);save();quiz();scrollTo(0,0)}
+function result(){const qs=Z.ids.map(i=>M[i]),c=qs.filter(q=>good(q,Z.a[q.id]||[])).length,bad=qs.filter(q=>!good(q,Z.a[q.id]||[])),by={};qs.forEach(q=>{const b=by[q.c]||=[0,0];b[1]++;if(good(q,Z.a[q.id]||[]))b[0]++});
+ $('q').innerHTML=`<p><b>${esc(Z.name)}</b></p><p class="big" style="color:var(--cv);margin:8px 0">${c}<small>/ ${qs.length}問 正解（${Math.round(c/qs.length*100)}%）</small></p><div style="margin:16px 0">${Object.entries(by).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]).map(([k,v])=>`<div class="tp"><b>${T[k]}</b><div class="bar"><i style="width:${v[0]/v[1]*100}%"></i></div><span>${v[0]}/${v[1]}問</span><span></span></div>`).join('')}</div><div class="row">${bad.length?`<button class="p" data-act="redo">間違えた${bad.length}問を解き直す</button>`:''}<button data-act="home">ホームへ</button></div>
+ ${bad.length?`<h3 style="margin-top:28px">間違えた問題と解説</h3>${bad.map(q=>`<details><summary>${esc(q.t)}</summary><p>${esc(q.q)}</p><ol>${q.o.map((o,i)=>`<li style="margin-top:6px">${key(q).includes(i+1)?'<b>【正】</b>':''}${esc(o)}${(Z.a[q.id]||[]).includes(i+1)?'（あなたの選択）':''}</li>`).join('')}</ol><p>${esc(q.e)}</p></details>`).join('')}`:''}`}
+let ck=0;function clock(){clearInterval(ck);if(!Z?.end||Z.sub)return;const f=()=>{const s=Math.max(0,Math.round((Z.end-Date.now())/1e3)),e=$('clk');if(e)e.textContent=`残り ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(!s&&view==='quiz'&&!Z.sub){clearInterval(ck);submit()}};f();ck=setInterval(f,1000)}
+function filt(){const w=$('s').value.trim().toLowerCase().split(/\s+/).filter(Boolean),t=+$('ft').value,s=$('fs').value;return Q.filter(q=>(!t||(t===99?q.id[0]==='X':q.c===t))&&(!s||(s==='f'?S.f[q.id]?.v:s==='m'?(S.k[q.id]?.k||S.k[q.id]?.m):s===stt(q)))&&w.every(x=>q.h.includes(x)))}
+function list(){const a=filt();$('cnt').textContent=`${a.length}問`;$('items').innerHTML=a.slice(0,lim).map(q=>`<button class="it" data-one="${q.id}" style="${dot[stt(q)]}"><b>${esc(q.t)}</b><span class="sub">${src(q)}・${T[q.c]}</span></button>`).join('')||'<p>当てはまる問題がありません。検索語を減らしてみてください。</p>';$('more').hidden=a.length<=lim}
+function notes(){$('nt').innerHTML=N.map(([h,r])=>`<div><h3>${h}</h3><dl>${r.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`).join('')}
+const DB=()=>new Promise((y,n)=>{const o=indexedDB.open('drill',1);o.onupgradeneeded=()=>o.result.createObjectStore('d');o.onsuccess=()=>y(o.result);o.onerror=()=>n(o.error)});
+const kv=async(m,...a)=>{const d=await DB();return new Promise((y,n)=>{const t=d.transaction('d',m==='get'?'readonly':'readwrite'),x=t.objectStore('d')[m](...a);t.oncomplete=()=>{d.close();y(x.result)};t.onerror=t.onabort=()=>{d.close();n(t.error)}})};
+const okQ=q=>q&&/^[ABC]\d{1,3}$/.test(q.id)&&T[q.c]&&['t','q','e'].every(k=>typeof q[k]==='string')&&Array.isArray(q.o)&&q.o.length===5&&q.o.every(o=>typeof o==='string')&&Array.isArray(q.k)&&q.k.length>1&&q.k.every(k=>[1,2,3,4,5].includes(k));
+function setQ(p){Q=[...p,...Q.filter(q=>q.id[0]==='X')];for(const q of Q){M[q.id]=q;q.h=(q.t+q.q+q.o.join('')+q.e).toLowerCase()}$('need').hidden=p.length>0;for(const [i,s] of [['exA','A'],['exB','B'],['exM','A']])document.querySelector(`[data-act=${i}]`).disabled=!p.some(q=>q.id[0]===s)}
+$('file').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const say=s=>{$('msg').textContent=s;$('msg').scrollIntoView({block:'center'})};
+ try{const j=JSON.parse(await f.text());if(Array.isArray(j)){if(!j.length||!j.every(okQ))throw 0;await kv('put',j,'q');navigator.storage?.persist?.();setQ(j);home();say(`${j.length}問を読み込みました。オフラインでも解けます。`)}
+ else if(j&&j.app==='drill'&&j.s?.r){merge(S,j.s);save();home();say('記録を読み込みました。')}else throw 0}catch(x){say('読み込めませんでした。mondai-data.jsonか、このアプリで書き出した記録を選んでください。')}});
+const act={imp(){$('file').click()},async exp(){const n='drill-kiroku.json',f=new File([JSON.stringify({app:'drill',s:S})],n,{type:'application/json'});try{if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f]});return}}catch(e){if(e.name==='AbortError')return}const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9e3)},
+ mixa(){const g=T.slice(1).map((_,i)=>shuffle(Q.filter(q=>q.c===i+1))),a=[],n=Math.min(+$('mn').value,Q.length);while(a.length<n)for(const x of shuffle(g))if(x.length&&a.length<n)a.push(x.pop());start(shuffle(a),'全分野ミックス')},
+ mixw(){const n=+$('mn').value,t=rankT().filter(x=>x.n>=5&&x.p<.8).slice(0,3).map(x=>x.i),w=shuffle(Q.filter(q=>stt(q)==='w')).sort((a,b)=>miss(b)-miss(a)),h=new Set(w.slice(0,t.length?Math.ceil(n*.6):n));for(const q of[...prio(Q.filter(q=>t.includes(q.c))),...w]){if(h.size>=n)break;h.add(q)}start(shuffle([...h]),'苦手ミックス')},today(){const d=due(),n=prio(Q.filter(q=>stt(q)==='n'&&q.id[0]!=='X')),x=prio(Q.filter(q=>stt(q)==='n'&&q.id[0]==='X')).slice(0,3),a=[...d.slice(0,10),...x];const h=new Set(a);for(const q of[...n,...d,...prio(Q)]){if(a.length>=20)break;if(!h.has(q)){h.add(q);a.push(q)}}start(shuffle(a),'今日の20問')},
+ wrong(){start(shuffle(Q.filter(q=>stt(q)==='w')).slice(0,20),'間違い直し')},app(){start(prio(Q.filter(q=>q.id[0]==='X')).slice(0,+$('num').value),'応用問題')},
+ resume(){go('quiz')},quit(){go(Z.exam?'exam':'home')},home(){go('home')},
+ exA(){start(Q.filter(q=>q.id[0]==='A'),'模試 第1回',{exam:1,min:+$('min').value})},exB(){start(Q.filter(q=>q.id[0]==='B'),'模試 第2回',{exam:1,min:+$('min').value})},
+ exM(){start(shuffle([...shuffle(Q.filter(q=>q.id[0]!=='X')).slice(0,35),...shuffle(Q.filter(q=>q.id[0]==='X')).slice(0,15)]),'模試 ミックス',{exam:1,min:+$('min').value})},
+ ans(){const q=M[Z.ids[Z.i]],a=Z.a[q.id]||[];if(a.length!==2||Z.done[q.id])return;Z.un[q.id]=$('un').checked;Z.done[q.id]=1;rec(q,good(q,a),Z.un[q.id]);ls('dr-z',Z);save();quiz();$('res').scrollIntoView({block:'nearest'})},
+ next(){if(Z.i+1<Z.ids.length){Z.i++;ls('dr-z',Z);quiz();scrollTo(0,0);$('qh').focus({preventScroll:true})}else if(Z.exam)submit();else{Z.sub=true;ls('dr-z',Z);quiz();scrollTo(0,0)}},
+ prev(){if(Z.i){Z.i--;ls('dr-z',Z);quiz();scrollTo(0,0)}},submit,
+ flag(){const i=Z.ids[Z.i],b=document.querySelector('[data-act=flag]'),v=S.f[i]?.v?0:1;S.f[i]={v,t:Date.now()};save();b.textContent=v?'見直し印を外す':'見直し印を付ける';b.setAttribute('aria-pressed',!!v)},
+ memo(){const q=M[Z.ids[Z.i]],k=[1,2,3,4,5].filter(i=>$('k'+i).checked),same=k.join()===[...q.k].sort().join();if(k.length!==2&&!same){$('mm').textContent='正しい選択肢を2つ選んでください。';return}
+  S.k[q.id]={k:same?null:k,m:$('memo').value.trim(),t:Date.now()};const r=S.r[q.id],ok=good(q,Z.a[q.id]||[]);if(r&&r.l!==(ok?1:0))S.r[q.id]={...r,l:ok?1:0,c:r.c+(ok?1:-1),b:ok?1:0,d:day()+(ok?2:0),t:Date.now()};save();quiz();$('mm').textContent='保存しました。'},
+ redo(){start(shuffle(Z.ids.map(i=>M[i]).filter(q=>!good(q,Z.a[q.id]||[]))),'解き直し')},these(){start(prio(filt()).slice(0,50),'一覧から')},more(){lim+=30;list()},
+ reset(){const b=$('b-reset');if(b.dataset.y){merge(S,{ep:Date.now()});Z=null;ls('dr-z',null);save();delete b.dataset.y;b.textContent='記録を消す';home()}else{b.dataset.y=1;b.textContent='本当に全部消す';setTimeout(()=>{delete b.dataset.y;b.textContent='記録を消す'},5000)}}};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled||!Q.length)return;const d=b.dataset;
+ if(d.go)go(d.go);else if(d.act)act[d.act]();else if(d.topic)start(prio(Q.filter(q=>q.c===+d.topic)).slice(0,+$('num').value),T[d.topic]);else if(d.one)start([M[d.one]],'1問だけ');else if(d.j){Z.i=+d.j;ls('dr-z',Z);quiz();scrollTo(0,0)}else if(d.op)pick(+d.op)});
+function pick(o){const i=Z.ids[Z.i];if(Z.done[i])return;let a=Z.a[i]||[];a=a.includes(o)?a.filter(x=>x!==o):[...a,o].slice(-2);Z.a[i]=a;ls('dr-z',Z);for(const b of document.querySelectorAll('.op'))b.setAttribute('aria-pressed',a.includes(+b.dataset.op));const x=document.querySelector('[data-act=ans]');if(x)x.disabled=a.length!==2}
+document.addEventListener('keydown',e=>{if(view!=='quiz'||!Z||Z.sub||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;if(/^[1-5]$/.test(e.key))pick(Z.p[Z.ids[Z.i]][e.key-1]);else if(e.key==='Enter'&&!/BUTTON|SUMMARY/.test(e.target.tagName)){e.preventDefault();const i=Z.ids[Z.i];Z.exam||Z.done[i]?act.next():act.ans()}});
+$('ed').addEventListener('change',e=>{if(e.target.value){S.ed=[e.target.value,Date.now()];save();home()}});$('shuf').addEventListener('change',e=>ls('dr-shuf',e.target.checked));
+$('ft').innerHTML='<option value="0">すべての分野</option><option value="99">応用問題</option>'+T.slice(1).map((t,i)=>`<option value="${i+1}">${t}</option>`).join('');
+for(const i of['s','ft','fs'])$(i).addEventListener('input',()=>{lim=30;list()});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(['home','weak','exam','list','notes'].includes(h)&&h!==view)go(h)});
+async function boot(h){try{Q=JSON.parse($('oyo').textContent)}catch(e){$('cd').textContent='問題データを読み込めませんでした。ページを開き直してください。';return}
+ let p=[];try{p=await kv('get','q')||[]}catch(e){}setQ(p);if(Z&&!Z.ids.every(i=>M[i]))Z=null;
+ const v=location.hash.slice(1);go(h?.v==='quiz'&&Z?'quiz':['weak','exam','list','notes'].includes(v)?v:'home')}
+boot();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+}</script></body></html>
